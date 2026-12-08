@@ -2,6 +2,38 @@
 
 Un proyecto de recetario que combina recetas familiares con ilustraciones de aspecto artesanal y dos propuestas editoriales: una moderna y otra tradicional. Incluye maquetas, imágenes de referencia, archivos editables, recursos gráficos y notas de diseño.
 
+## Previsualización de los recetarios
+
+Dos propuestas visuales exploran el mismo proyecto: una de estilo tradicional, con papel cálido y adornos de aire antiguo, y otra moderna, más despejada.
+
+| Modelo tradicional | Modelo moderno |
+| --- | --- |
+| ![Primera propuesta de recetario tradicional con dibujos de ingredientes y utensilios](modelo-tradicional.png) | ![Primera propuesta de recetario moderno con recetas ilustradas](modelo-moderno.png) |
+
+### Recetario familiar moderno
+
+Estas imágenes muestran páginas del PDF actual: la portada, una portada de sección, recetas familiares y una página reservada para nuevas recetas.
+
+| Portada | Entrantes |
+| --- | --- |
+| ![Portada del recetario familiar moderno](previsualizaciones/familiar-portada.png) | ![Portada de la sección Entrantes](previsualizaciones/familiar-entrantes.png) |
+
+| Gachamiga | Gazpachos manchegos |
+| --- | --- |
+| ![Página de la receta familiar de gachamiga](previsualizaciones/familiar-gachamiga.png) | ![Página de gazpachos manchegos con su cuchara de madera](previsualizaciones/familiar-gazpachos.png) |
+
+| Flan de huevo | Páginas para escribir |
+| --- | --- |
+| ![Página de flan de huevo de la tía Maruja](previsualizaciones/familiar-flan.png) | ![Página para añadir recetas a mano](previsualizaciones/familiar-notas.png) |
+
+### Ilustraciones de ingredientes
+
+Los dibujos de la versión familiar representan platos, ingredientes y utensilios con una textura inspirada en los lápices de colores y las ceras.
+
+![Ilustraciones de entrantes y platos principales](recetario-familiar-moderno/ilustraciones-entrantes-y-principales.png)
+
+![Ilustraciones de platos principales, postres y utensilios](recetario-familiar-moderno/ilustraciones-principales-y-postres.png)
+
 ## Recetario familiar moderno
 
 La versión más reciente reúne 14 recetas familiares organizadas en entrantes, platos principales y postres, y reserva 12 páginas para añadir recetas a mano. Los nombres familiares se han conservado en las recetas; los fragmentos incompletos o dudosos están señalados para revisarlos con las fuentes originales.
