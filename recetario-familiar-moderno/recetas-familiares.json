@@ -1,0 +1,114 @@
+[
+  {
+    "section": "Entrantes",
+    "title": "Croquetas de bacalao",
+    "origin": "Receta de mi mamá",
+    "ingredients": "Pan duro a remojo en agua\nBacalao desalado\n1 huevo crudo\nUn poco de perejil picado\n1 cucharada sopera de harina\nPimienta y nuez moscada\nPan rallado para freírlas",
+    "preparation": "La receta conservada recoge los ingredientes, pero no incluye la preparación.",
+    "note": "Pendiente de completar la preparación con la receta familiar."
+  },
+  {
+    "section": "Entrantes",
+    "title": "Croquetas de carne",
+    "origin": "Mamá",
+    "ingredients": "Resto de carne de cocido\nPan duro mojado en agua\nPan rallado\nHarina, en su caso\nAjo y perejil\nHuevo",
+    "preparation": "Cortar todo muy pequeño y mezclar con el pan. Poner el huevo, las especias y el pan rallado.",
+    "note": "El texto menciona especias, pero no precisa cuáles ni explica la cocción."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Libro de ternera",
+    "origin": "Receta de mamá",
+    "ingredients": "1 libro de ternera abierto y sin nervios\nPimienta y sal\nZumo de limón\n2 lonchas gruesas de jamón serrano\nHilo para atarlo\nAceite",
+    "preparation": "Poner al principio del libro el jamón entreverado, sal, pimienta y zumo de limón. Enrollarlo, atarlo y ponerlo en la cazuela con aceite, dando vueltas a la carne. El tiempo varía en función del peso: para 2 kg, unas 2 horas.",
+    "note": ""
+  },
+  {
+    "section": "Platos principales",
+    "title": "Arroz con pie y oreja",
+    "origin": "Mamá",
+    "ingredients": "Pie y oreja\nArroz\nAceite y dientes de ajo\nGarbanzos\nLimón y sal",
+    "preparation": "Al comprar el pie y la oreja, ponerles limón y sal; lavarlos en el momento de cocinarlos. Ponerlos en una olla con agua y sal y los garbanzos. Hervir hasta que estén bien hechos, unas 2 horas.\nEn una cacerola, dorar los ajos en aceite y sofreír el arroz. Añadir el caldo hirviendo. Si los garbanzos son cocidos, incorporarlos 5 minutos antes de apagar el fuego.",
+    "note": "Faltan cantidades y tiempo de cocción del arroz; confirmar si los garbanzos van crudos o cocidos."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Gachamiga",
+    "origin": "Mamá",
+    "ingredients": "3 ajos sin pelar\n110 ml de aceite\n200 g de harina [palabra ilegible: «cuchorros»?]\n0,6 de agua [unidad sin indicar]\nSalchichas o beicon",
+    "preparation": "Freír las salchichas o el beicon en el aceite y apartar. Añadir los ajos y la harina y cocinar unos 2 minutos a fuego suave.\nCuando esté bien dorada, añadir poco a poco el agua. Cuando el aceite [¿salpica o sale?] y las orillas estén hechas, dar vueltas como una tortilla. Aproximadamente 1 hora.",
+    "note": "Confirmar la palabra junto a la harina, la unidad del agua y la indicación sobre el aceite."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Gazpachos manchegos",
+    "origin": "Mamá, mía y prima Popi · 4 personas",
+    "ingredients": "½ cebolla morada pequeña, picada o rallada\n½ conejo y ½ pollo de campo (5 trozos)\n1 cabeza de ajos y 2 hojas de laurel\nTomate frito [cantidad ilegible]\nCúrcuma y azafrán\n1 o 2 cucharadas de tomate concentrado [confirmar]\n1 torta y media\n1 cucharada de tomillo\nAOVE",
+    "preparation": "Sofreír la carne: primero el pollo; el conejo después [el orden de retirar y añadir necesita confirmación]. Añadir el tomate concentrado, el frito, la cebolla, el tomillo y el agua, y hervir.\nSofreír los gazpachos, añadir el caldo y hervir 5 minutos.\nEn la nota original aparece: «Pescado: como el arroz y los gazpachos, 5 minutos».",
+    "note": "Confirmar cantidades y pasos, incluidos los ajos, el laurel y el sentido de la nota sobre pescado."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Arroz con pollo",
+    "origin": "Mamá · 1980 · 4 personas",
+    "ingredients": "½ pollo\n1 tomate rallado\nUn trozo de pimiento rojo o verde\nJudías verdes y champiñón\nAjos tiernos o secos\nPerejil y sal\nCúrcuma o azafrán",
+    "preparation": "Sofreír la carne de pollo junto con el tomate, el pimiento […] y las judías. Añadir el agua […] y hervir entre ¾ de hora y 1 hora […].\nPoner el arroz sofrito […] tomate rallado y el caldo hirviendo […].",
+    "note": "La fotografía original corta el borde derecho: faltan cantidades y fragmentos de preparación."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Arroz con pescado",
+    "origin": "Mamá · para 4 y yo",
+    "ingredients": "½ morrallo fresco / puerros / cebolla\n1 sepia fresca\n1 filete de atún\nGamba arrocera\nArroz: 1 medida por persona\nCaldo: 2 medidas × 4\nTomate rallado y pimiento rojo",
+    "preparation": "Sofreír el tomate y hacer el caldo, previamente sofriendo puerros, cebolla […] morrallo, y hervir en olla […] adicional 1 hora, en exprés […].\nSofreír la sepia, el pimiento y el tomate, y reservar. Después, en el paellero, sofreír [tomate] y el arroz. Añadir el caldo colado.",
+    "note": "La fotografía original está cortada: confirmar cantidades, tiempos y cuándo añadir el pescado y la gamba."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Arroz tonto",
+    "origin": "Mamá",
+    "ingredients": "Arroz\nCaldo de cocido: doble cantidad que de arroz\nGarbanzos y carne del cocido\nTomate para sofreír\nAjos y aceite\nOpcional: pimiento rojo o verde y ajos tiernos",
+    "preparation": "Sofreír el tomate. Mientras, calentar el caldo con los garbanzos hasta que hierva.\nAñadir el arroz al tomate sofrito; cuando esté más o menos, incorporar el caldo hirviendo, la carne y los garbanzos. Cocinar 16 minutos. Se pueden añadir pimientos y ajos tiernos.",
+    "note": ""
+  },
+  {
+    "section": "Platos principales",
+    "title": "Redondo de ternera",
+    "origin": "Mamá",
+    "ingredients": "1 redondo con 3 incisiones\nBeicon muy fino\nCebollas\n1 tomate\nZanahorias («carotas»)",
+    "preparation": "Introducir el beicon en los agujeros, atar el redondo y sofreír con la cebolla ya sofrita. Añadir el tomate y las zanahorias.\nCocer ¾ de hora. Dejar enfriar y filetear. Pasar la salsa por el chino.",
+    "note": "La receta no especifica cantidades ni líquido de cocción."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Pelotas Teresa",
+    "origin": "Mi suegra · notas de tía Carmen",
+    "ingredients": "½ kg de ternera\n½ kg de pollo o pavo\n1 blanco [confirmar]\n1 longanizita\nTocino con veta de jamón\nRalladura y zumo de 1 limón\n2 huevos y 1 puñado de piñones\nAjos laminados y perejil\nMiga de pan de hogaza mojada en agua\nCanela, pimienta y clavo",
+    "preparation": "Darles forma. Echarlas a la olla cuando estén las patatas.\nSi se compran hechas, la tía Carmen recomienda añadir 1 trozo de pavo picado, ¼ de pechuga de pollo picado y ¼ de tocino ibérico. No añadir más huevo: las endurece y aprieta.",
+    "note": "Confirmar qué es «1 blanco», las unidades de las cantidades de la nota y los pasos que faltan."
+  },
+  {
+    "section": "Postres",
+    "title": "Flan de huevo",
+    "origin": "Tía Maruja",
+    "ingredients": "½ l de leche\n4 huevos\n4 cucharadas soperas de azúcar",
+    "preparation": "Mezclar la leche con el azúcar hasta que se diluya. Batir los huevos, mezclarlos con la leche y repartir en las flaneras.\nCocinar al baño maría: poner agua en la cacerola y, cuando empiece a hervir, contar 8 minutos.",
+    "note": "Comprobar el tiempo y que el flan esté cuajado antes de servir."
+  },
+  {
+    "section": "Postres",
+    "title": "Buñuelos de viento",
+    "origin": "Mamá",
+    "ingredients": "150 g de harina de trigo común\n250 ml de agua\n4 huevos grandes o M\n50 g de mantequilla\n5 g de sal\n10 g de levadura química\n50 g de azúcar para rebozar\nPiel de limón y aceite para freír",
+    "preparation": "La masa también sirve para profiteroles. Verter el agua en un cazo, añadir 2 cortezas de limón y la mantequilla. Dejar que se funda e infusione la cáscara; retirarla.\nAñadir la harina mezclada con la levadura e integrar, con el calor residual, los huevos uno a uno y poco a poco. Freír en abundante aceite caliente […]; se dan la vuelta solos […] veces, cuando estén dorados […].",
+    "note": "El final está cortado y la nota no indica cuándo se añade la sal."
+  },
+  {
+    "section": "Postres",
+    "title": "Pudin de manzanas",
+    "origin": "Tía Gracia",
+    "ingredients": "Pan del día anterior en rebanadas muy finas\n2 manzanas\n5 huevos\n½ l de leche\nAzúcar tostada y un poco de agua",
+    "preparation": "Tostar el azúcar con un poco de agua en una cazuela. Añadir 2 copas de manzanas a láminas y 1 de pan, hasta un grosor de 4 cm.\nAñadir los 5 huevos batidos mezclados con la leche. Poner a fuego abierto y, cuando esté caliente, bajar al mínimo durante 1 hora. Pasar a la fuente y guardar en la nevera 2 días. Servir muy frío.",
+    "note": "Confirmar si «copas» significa capas y la cantidad de azúcar."
+  }
+]
