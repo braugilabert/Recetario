@@ -3,6 +3,8 @@ import PDFKit
 struct Recipe: Codable { let section: String; let title: String; let origin: String; let ingredients: String; let preparation: String; let note: String }
 let root=URL(fileURLWithPath:"/Users/marmota/Documents/Recetario-previsualizaciones/recetario-familiar-moderno")
 let recipes=try JSONDecoder().decode([Recipe].self,from:Data(contentsOf:root.appendingPathComponent("recetas-familiares.json")))
+struct PageSpec: Codable { let kind: String; let title: String?; let index: Int? }
+let pages=try JSONDecoder().decode([PageSpec].self,from:Data(contentsOf:root.appendingPathComponent("paginacion.json")))
 let sheets=["ilustraciones-entrantes-y-principales.png","ilustraciones-principales-y-postres.png"].map{NSImage(contentsOf:root.appendingPathComponent($0))!}
 let rust=NSColor(calibratedRed:0.66,green:0.27,blue:0.16,alpha:1)
 let olive=NSColor(calibratedRed:0.35,green:0.40,blue:0.24,alpha:1)
@@ -24,14 +26,16 @@ final class Page:NSView {
  }
  override func draw(_ dirtyRect:NSRect) {
   NSColor.white.setFill();bounds.fill()
-  if n==0 {
+  let spec=pages[n]
+  if spec.kind == "blank" { return }
+  if spec.kind == "cover" {
    text("RECETAS Y RECUERDOS",NSRect(x:95,y:110,width:350,height:18),f("Helvetica",10),olive)
    text("Recetas de\nnuestra familia",NSRect(x:92,y:155,width:390,height:130),f("Baskerville",43),rust)
    line(95,308,175)
    text("Platos que nos acompañan",NSRect(x:95,y:327,width:360,height:25),f("Baskerville-Italic",17),olive)
    art(5,NSRect(x:125,y:385,width:290,height:155))
    text("EDICIÓN DE TRABAJO",NSRect(x:95,y:594,width:300,height:18),f("Helvetica",9),olive)
-  } else if n==1 {
+  } else if spec.kind == "index" {
    text("Índice",NSRect(x:58,y:49,width:420,height:48),f("Baskerville",35),rust)
    line(60,102,420)
    var y:CGFloat=118
@@ -39,16 +43,29 @@ final class Page:NSView {
     text(section,NSRect(x:62,y:y,width:400,height:20),f("Baskerville-SemiBold",15),olive);y += 23
     for (i,r) in recipes.enumerated() where r.section==section {
      text(r.title,NSRect(x:73,y:y,width:365,height:18),f("Baskerville",12.5))
-     text("\(i+3)",NSRect(x:453,y:y,width:30,height:18),f("Baskerville",12),rust)
+     let recipePage=pages.firstIndex(where: { $0.kind == "recipe" && $0.index == i })! + 1
+     text("\(recipePage)",NSRect(x:453,y:y,width:30,height:18),f("Baskerville",12),rust)
      y += 21
     }
     y += 8
    }
    line(62,y+2,420,olive.withAlphaComponent(0.35))
    text("Mis recetas",NSRect(x:62,y:y+14,width:300,height:18),f("Baskerville-Italic",13),olive)
-   text("17–28",NSRect(x:440,y:y+14,width:45,height:18),f("Baskerville",12),rust)
-  } else if n<16 {
-   let i=n-2, r=recipes[i], reversed=i%3==1
+   let start=pages.firstIndex(where: { $0.kind == "section" && $0.title == "Mis recetas" })! + 1
+   let end=pages.lastIndex(where: { $0.kind == "notes" })! + 1
+   text("\(start)–\(end)",NSRect(x:440,y:y+14,width:45,height:18),f("Baskerville",12),rust)
+  } else if spec.kind == "section" {
+   let title=spec.title!
+   let index: Int = title == "Entrantes" ? 0 : title == "Platos principales" ? 5 : title == "Postres" ? 12 : 14
+   text("RECETAS DE NUESTRA FAMILIA",NSRect(x:85,y:118,width:400,height:20),f("Helvetica",10),olive)
+   let titleSize: CGFloat = title == "Platos principales" ? 34 : 43
+   text(title,NSRect(x:85,y:175,width:400,height:70),f("Baskerville",titleSize),rust)
+   line(85,270,160)
+   let phrase = title == "Mis recetas" ? "Para seguir escribiendo nuestra historia" : "Sabores para compartir"
+   text(phrase,NSRect(x:85,y:290,width:385,height:28),f("Baskerville-Italic",16),olive)
+   art(index,NSRect(x:125,y:355,width:290,height:180))
+  } else if spec.kind == "recipe" {
+   let i=spec.index!, r=recipes[i], reversed=i%3==1
    let titleSize:CGFloat=r.title.count>21 ? 27:31
    text(r.title,NSRect(x:56,y:48,width:430,height:43),f("Baskerville",titleSize),rust)
    text(r.section.uppercased()+" · "+r.origin,NSRect(x:58,y:95,width:425,height:24),f("Helvetica",9),olive)
@@ -87,6 +104,6 @@ final class Page:NSView {
  }
 }
 let doc=PDFDocument()
-for i in 0..<28 {let v=Page(i);let data=v.dataWithPDF(inside:v.bounds);guard let pg=PDFDocument(data:data)?.page(at:0) else {fatalError()};doc.insert(pg,at:i)}
+for i in 0..<pages.count {let v=Page(i);let data=v.dataWithPDF(inside:v.bounds);guard let pg=PDFDocument(data:data)?.page(at:0) else {fatalError()};doc.insert(pg,at:i)}
 guard doc.write(to:root.appendingPathComponent("recetario-familiar-moderno.pdf")) else {fatalError()}
 print("PDF: \(doc.pageCount) páginas")
