@@ -214,5 +214,45 @@
     "ingredients": "Higos secos\nAlmendras\nCanela\nMatalahúva\nHarina de maíz",
     "preparation": "Abrir los higos secos y rellenarlos de almendra, matalahúva y canela. Cerrarlos y aplastarlos colocando peso encima. Cuando estén listos, añadir harina de maíz.",
     "note": "La receta no especifica cantidades ni el tiempo de prensado."
+  },
+  {
+    "section": "Entrantes",
+    "title": "Croquetas de huevo duro",
+    "origin": "Belén",
+    "ingredients": "Huevos duros\nAceite y harina\nLeche\nAjos, opcional\nHuevo y harina o pan rallado para rebozar",
+    "preparation": "Preparar una bechamel: sofreír la harina en un poco de aceite; si se desea, añadir unos ajos. Incorporar la leche poco a poco y remover hasta obtener una masa compacta. Dejar enfriar.\nTomar porciones de masa con una cuchara, extenderlas en la mano y colocar dentro un trozo de huevo duro. Cubrirlo con la masa, pasar por huevo y harina o pan rallado y freír. Sacar a papel de cocina para retirar el exceso de aceite.",
+    "note": "El audio no indica cantidades."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Patatas con pimiento",
+    "origin": "Belén",
+    "ingredients": "Patatas\nPimientos verdes y, si se desea, rojos\nAceite\nSal al gusto",
+    "preparation": "Cortar las patatas muy finas. Cortar los pimientos en tiras y partirlas por la mitad. Poner ambos en la sartén con aceite y cocinar muy lentamente, removiendo a menudo para que las patatas tomen el sabor del pimiento.\nCuando las patatas se vuelvan más transparentes y estén algo tostadas por fuera, retirar junto con el pimiento y escurrir el exceso de aceite. Salar al gusto y servir.",
+    "note": "Confirmar el tipo de pimiento y las cantidades: la indicación del audio sobre los colores no resulta del todo clara."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Patatas del yayo con huevos",
+    "origin": "Belén",
+    "ingredients": "Patatas\nHuevos\nAceite",
+    "preparation": "Cortar las patatas muy finas y freírlas «al montón», removiendo con frecuencia. Cuando estén completamente blandas y se deshagan con la rasera, sacarlas.\nFreír los huevos en el aceite de las patatas. Servirlos sobre las patatas, enteros o rotos, o bien al lado.",
+    "note": "El audio no indica cantidades ni precisa la temperatura del aceite."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Pisto de la yaya",
+    "origin": "Belén · receta de la yaya",
+    "ingredients": "Tomate natural triturado o tomate frito\nCebolla y pimiento\nAceite\n2 huevos",
+    "preparation": "Si se usa tomate natural triturado, poner aceite en una sartén, añadir el tomate y dejar que se evapore el agua unos 10 a 15 minutos. Incorporar la cebolla y el pimiento y remover mientras se cocinan y se mezclan los sabores.\nCuando el pimiento esté blando y el pisto hecho, añadir dos huevos enteros y remover para que queden en hebras.",
+    "note": "El audio no indica cantidades de verduras ni especifica el procedimiento completo si se usa tomate frito."
+  },
+  {
+    "section": "Platos principales",
+    "title": "Pizza de atún y queso",
+    "origin": "Belén",
+    "ingredients": "1 base de pizza comprada o casera\nTomate frito o tomate natural\nAtún\nQueso en lonchas",
+    "preparation": "Cubrir la base de pizza con tomate frito o natural; la narradora comenta que el tomate frito deja la masa más esponjosa. Repartir el atún por encima y cubrir con queso en lonchas. Meter al horno y vigilar hasta que esté hecha.",
+    "note": "El audio no indica temperatura ni tiempo; dice «hasta que se ha deshecho el atún», probablemente refiriéndose al queso: confirmar."
   }
 ]
