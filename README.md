@@ -30,19 +30,19 @@ Estas imágenes muestran páginas del PDF actual: la portada, una portada de sec
 
 Los dibujos de la versión familiar representan platos, ingredientes y utensilios con una textura inspirada en los lápices de colores y las ceras.
 
-![Ilustraciones de entrantes y platos principales](recetario-familiar-moderno/ilustraciones-entrantes-y-principales.png)
+![Ilustraciones de entrantes y platos principales](recetario-familiar-moderno/ilustraciones/ilustraciones-entrantes-y-principales.png)
 
-![Ilustraciones de platos principales, postres y utensilios](recetario-familiar-moderno/ilustraciones-principales-y-postres.png)
+![Ilustraciones de platos principales, postres y utensilios](recetario-familiar-moderno/ilustraciones/ilustraciones-principales-y-postres.png)
 
 ## Recetario familiar moderno
 
-La versión más reciente reúne 14 recetas familiares organizadas en entrantes, platos principales y postres, y reserva 12 páginas para añadir recetas a mano. Los nombres familiares se han conservado en las recetas; los fragmentos incompletos o dudosos están señalados para revisarlos con las fuentes originales.
+La edición de trabajo reúne las recetas por familia y dentro de cada apartado las ordena en entrantes, platos principales y postres. Incluye páginas decoradas para añadir recetas a mano y señala los datos que necesitan confirmación.
 
-- [Ver el recetario familiar en PDF](recetario-familiar-moderno/recetario-familiar-moderno.pdf)
-- [Abrir el recetario familiar editable](recetario-familiar-moderno/recetario-familiar-moderno-editable.html)
-- [Consultar los textos de las recetas](recetario-familiar-moderno/recetas-familiares.json)
+- [Ver el recetario familiar actual en PDF](recetario-familiar-moderno/recetario-familiar-recetas-actualizadas.pdf).
+- [Consultar los textos de las recetas incorporadas](recetario-familiar-moderno/datos/recetas-maribel-cotejadas.json) y el [orden del libro](recetario-familiar-moderno/datos/grupos-nueva-edicion-parcial.json).
+- [Ver las ilustraciones](recetario-familiar-moderno/ilustraciones/), incluidos los originales y las versiones con fondo blanco.
 
-Para editar el libro, descarga el archivo HTML, ábrelo en un navegador y pulsa sobre el texto que quieras modificar. Después, selecciona **Guardar copia editable**. Desde el navegador también puedes imprimirlo o guardar una nueva copia en PDF. Los cambios del HTML no modifican automáticamente el PDF incluido en el proyecto; revisa que todo el texto siga cabiendo antes de imprimir.
+La carpeta `recetario-familiar-moderno` está organizada en `ilustraciones`, `codigo`, `datos` y `maquetacion`; los PDF permanecen en la carpeta principal. Los datos JSON pueden editarse para preparar cambios posteriores. La generación del PDF actual usa el script Swift de `maquetacion` y requiere macOS; las maquetas HTML corresponden a etapas anteriores y no recogen automáticamente todas las recetas actuales.
 
 ## Maquetas y referencias
 
@@ -57,3 +57,5 @@ La carpeta `maquetas` conserva los recursos, ilustraciones y herramientas de tra
 ## Estado del proyecto
 
 Los documentos son **maquetas de trabajo**, no archivos definitivos para imprenta. Antes de publicar o imprimir hay que completar y revisar las recetas marcadas, cerrar el diseño y comprobar las especificaciones de producción de la imprenta elegida, incluida la cubierta completa.
+
+Los PDF de gran tamaño se guardan mediante Git LFS. Para descargarlos al clonar o actualizar el repositorio, instala Git LFS y ejecuta `git lfs install` y `git lfs pull`. Los scripts de maquetación que reconstruyen el PDF base necesitan conservar el historial del repositorio.

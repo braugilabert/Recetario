@@ -9,3 +9,15 @@ Mantener dos estilos: tradicional, cercano a la primera muestra con papel cálid
 Conservar un documento editable para modificar cantidades y textos sin IA. Reservar páginas con vida visual y espacio suficiente para escribir recetas a mano.
 
 Las recetas actuales son provisionales y deben reemplazarse o revisarse cuando la usuaria proporcione las definitivas. Los PDF son muestras; falta preparar y revisar los archivos finales para KDP.
+
+REVISIÓN DEL MATERIAL ACTUALIZADO EN GITHUB — 12 de diciembre de 2026
+
+La línea familiar moderna continúa con papel blanco, tipografía de estilo Baskerville, títulos terracota, subtítulos verde oliva, líneas finas, amplio espacio de lectura y dibujos de ingredientes con textura de lápices o ceras. Mantener el estilo visual al ampliar el recetario y hacer que cada ilustración corresponda a su receta, variando su ubicación.
+
+La organización más reciente agrupa las recetas por personas: Belén, Teresa, tía Maruja y tía Gracia. Las portadas por persona reservan espacio para una fotografía. Conservar este enfoque y las atribuciones, salvo nueva indicación.
+
+El PDF «recetario-familiar-por-personas.pdf» reúne la versión organizada por personas. Los nuevos audios y sus recetas tienen archivos adicionales; «orden-audios-belen.json» y «maquetacion-audios-belen.html» preparan una ampliación, pero en la revisión actual no se ha localizado el PDF final con audios que espera crear «montar_audios_belen.py». Comprobar la versión efectiva y no regenerar desde una fuente anterior sin integrar antes todos los cambios.
+
+Las transcripciones de los audios se identifican como automáticas y pendientes de revisión auditiva; conservar las dudas y no inventar cantidades o pasos. Las páginas de notas y la edición sin IA siguen siendo requisitos del proyecto.
+
+Mantener el requisito previo de portadas e índice a la derecha, con página en blanco a la izquierda y las páginas de ajuste que hagan falta. Antes de producir un nuevo PDF completo, comprobar que el orden por persona más reciente también respeta esa paginación: no debe suponerse que las versiones parciales actuales ya lo cumplen.

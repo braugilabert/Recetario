@@ -1,0 +1,757 @@
+[
+  {
+    "name": "Recetas de Mamá (Yaya Belén)",
+    "recipes": [
+      {
+        "title": "Croquetas de bacalao",
+        "old": 4,
+        "section": "Entrantes"
+      },
+      {
+        "title": "Croquetas de carne",
+        "old": 5,
+        "section": "Entrantes"
+      },
+      {
+        "title": "Croquetas de huevo duro",
+        "old": 6,
+        "section": "Entrantes"
+      },
+      {
+        "title": "Sopa de menudillos de mamá",
+        "new": "sopa_menudillos_belen",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Libro de ternera",
+        "old": 7,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz con pie y oreja",
+        "old": 8,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Gachamiga",
+        "old": 9,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Gazpachos manchegos",
+        "old": 10,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz con pollo",
+        "old": 11,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz con pescado",
+        "old": 12,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz tonto",
+        "old": 13,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Redondo de ternera",
+        "old": 14,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Patatas con pimiento",
+        "old": 15,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Patatas del yayo con huevos",
+        "old": 16,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Pisto de la yaya",
+        "old": 17,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Pizza de atún y queso",
+        "old": 18,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Potaje blanco de mamá",
+        "new": "potaje_blanco_belen",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Lentejas de mamá",
+        "new": "lentejas_belen",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Potaje de garbanzos de mamá",
+        "new": "potaje_garbanzos_belen",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz con bacalao y garbanzos",
+        "new": "arroz_bacalao_belen",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Potaje de garbanzos y acelgas",
+        "new": "potaje_acelgas_belen",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Cocido de mamá",
+        "new": "cocido_belen",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Patatas con ternera, pavo o pollo",
+        "new": "patatas_carne_belen",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Buñuelos de viento",
+        "old": 19,
+        "section": "Postres"
+      },
+      {
+        "title": "Galletas de mamá",
+        "new": "galletas_belen",
+        "section": "Postres"
+      }
+    ]
+  },
+  {
+    "name": "Recetas de Almansa (Tía Maruja, Tía Pepita, Tía Gracia y Prima Paqui)",
+    "recipes": [
+      {
+        "title": "Patatas gratinadas de tía Gracia",
+        "new": "patatas_gracia",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Pisto de tía Paqui",
+        "new": "pisto_tia_paqui",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Flan de huevo",
+        "old": 36,
+        "section": "Postres"
+      },
+      {
+        "title": "Pudin de manzanas",
+        "old": 38,
+        "section": "Postres"
+      },
+      {
+        "title": "Buñuelos de la prima Paqui",
+        "new": "bunuelos_paqui",
+        "section": "Postres"
+      },
+      {
+        "title": "Sorbete de limón de Paqui",
+        "new": "sorbete_paqui",
+        "section": "Postres"
+      },
+      {
+        "title": "Tortas de calabaza",
+        "new": "tortas_calabaza_gracia",
+        "section": "Postres"
+      },
+      {
+        "title": "Bizcocho de tía Gracia",
+        "new": "bizcocho_gracia",
+        "section": "Postres"
+      },
+      {
+        "title": "Magdalenas de tía Pepita",
+        "new": "magdalenas_pepita",
+        "section": "Postres"
+      },
+      {
+        "title": "Rollos de vino de tía Gracia",
+        "new": "rollos_vino_gracia",
+        "section": "Postres"
+      }
+    ]
+  },
+  {
+    "name": "Recetas de Teresa (Manolo)",
+    "recipes": [
+      {
+        "title": "Pelotas Teresa",
+        "old": 21,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Cocido con pelotas",
+        "old": 22,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Potaje de calabaza",
+        "old": 23,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Caldo colorado con bacalao",
+        "old": 24,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Cordero al horno",
+        "old": 25,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Migas de pan",
+        "old": 26,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz con conejo y caracoles",
+        "old": 27,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz de vigilia",
+        "old": 28,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz al horno",
+        "old": 29,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Michirones (habas hervidas)",
+        "old": 30,
+        "section": "Platos principales"
+      },
+      {
+        "title": "Sopada",
+        "old": 31,
+        "section": "Postres"
+      },
+      {
+        "title": "Plato ligero",
+        "old": 32,
+        "section": "Postres"
+      },
+      {
+        "title": "Suflé",
+        "old": 33,
+        "section": "Postres"
+      },
+      {
+        "title": "Pan de higo",
+        "old": 34,
+        "section": "Postres"
+      },
+      {
+        "title": "Pastel de Teresa Zaplana",
+        "new": "pastel_teresa_zaplana",
+        "section": "Postres"
+      }
+    ]
+  },
+  {
+    "name": "Recetas de Carmen (Juse)",
+    "recipes": [
+      {
+        "title": "Filetes de ternera en salsa",
+        "new": "filetes",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Cocido con pelotas",
+        "new": "cocido",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Pularda rellena de Carmen",
+        "new": "pularda_carmen",
+        "section": "Platos principales"
+      }
+    ]
+  },
+  {
+    "name": "Familia Verdú (Gonzalo, Belencita y Juse)",
+    "recipes": [
+      {
+        "title": "Patatas chafadas de Juse",
+        "new": "patatas_juse",
+        "section": "Entrantes"
+      }
+    ]
+  },
+  {
+    "name": "Más recetas",
+    "recipes": [
+      {
+        "title": "Tres ajos blancos con melón",
+        "new": "ajo",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Carpaccio de tomate · Instagram",
+        "new": "carpaccio",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Ensalada de Martín Berasategui",
+        "new": "ensalada_berasategui",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Quiche de verduras",
+        "new": "quiche_verduras_instagram",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Gazpacho de tomate y albaricoque",
+        "new": "gazpacho_albaricoque",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Gazpacho de sandía",
+        "new": "gazpacho_sandia",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Crema de coliflor",
+        "new": "coliflor_berasategui",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Crema fría de maíz y feta",
+        "new": "crema_maiz",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Arroz con costra",
+        "new": "arroz_costra_rosario",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Espaldilla de ternera",
+        "new": "ternera_berasategui",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz a banda con tropezones",
+        "new": "arroz_banda_salmorreta",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Bizcocho de higos",
+        "new": "bizcocho_higos_berasategui",
+        "section": "Postres"
+      },
+      {
+        "title": "Tarta de queso de La Viña",
+        "new": "tarta_queso_vina",
+        "section": "Postres"
+      }
+    ]
+  },
+  {
+    "name": "Mis recetas",
+    "recipes": [
+      {
+        "title": "Pimientos asados con boquerones",
+        "new": "pimientos",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Gazpacho verde",
+        "new": "verde",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Gazpacho de cerezas",
+        "new": "cerezas",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Pimientos de piquillo rellenos",
+        "new": "piquillo",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Causa limeña",
+        "new": "causa",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Pan integral de espelta",
+        "new": "pan_espelta",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Crema de coliflor",
+        "new": "crema_coliflor",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Tomate con pimientos y bacalao de Encarna",
+        "new": "tomate_encarna",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Ensalada «El Mercat»",
+        "new": "ensalada_mercat",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Ensalada de alcachofas de Encarna",
+        "new": "ensalada_alcachofas",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Ensalada de brevas",
+        "new": "ensalada_brevas",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Pastel de boquerón",
+        "new": "pastel_boqueron",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Almejas en salsa de pimentón",
+        "new": "almejas_pimenton",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Coca de mollitas",
+        "new": "coca_mollitas",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Masa de coca de María",
+        "new": "coca_maria",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Huevos escalfados con salmón",
+        "new": "huevos_salmon",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Sopa de bocata de jamón ibérico",
+        "new": "sopa_bocata_jamon",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Pastel de salmón y espinacas",
+        "new": "pastel_salmon_espinacas",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Gazpacho de pepino",
+        "new": "gazpacho_pepino",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Masa de empanada de Aurora",
+        "new": "masa_aurora",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Sardinas marinadas con hinojo",
+        "new": "sardinas_hinojo",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Espinacas con feta y pasta filo",
+        "new": "espinacas_feta",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Ensalada de alubias",
+        "new": "ensalada_alubias",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Ceviche de langostinos",
+        "new": "ceviche_langostinos",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Foie envuelto en cecina",
+        "new": "foie_cecina",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Chips de plátano maduro",
+        "new": "chips_platano",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Ensalada con pollo",
+        "new": "ensalada_pollo",
+        "section": "Entrantes"
+      },
+      {
+        "title": "Mero con alioli",
+        "new": "mero",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Solomillos en escabeche",
+        "new": "escabeche",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Sardinas al microondas",
+        "new": "sardinas",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Atún sashimi",
+        "new": "sashimi",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Marmitako",
+        "new": "marmitako",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Musaka de verduras asadas",
+        "new": "musaka",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Pollo de campo al horno",
+        "new": "pollo_horno",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Rodaballo estofado",
+        "new": "rodaballo",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Bacalao a la vizcaína",
+        "new": "bacalao_vizcaina",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Pollo al curry",
+        "new": "pollo_curry",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Musaka de carne",
+        "new": "musaka_carne",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Solomillos con azúcar",
+        "new": "solomillo_azucar",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Manitas de cerdo",
+        "new": "manitas_cerdo",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Lomo de orza",
+        "new": "lomo_orza",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Atún en escabeche",
+        "new": "atun_escabeche",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Arroz con bogavante",
+        "new": "arroz_bogavante_encarna",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Pavo de Navidad",
+        "new": "pavo_navidad",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Pastel de rape y merluza",
+        "new": "pastel_rape",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Solomillo relleno en hojaldre",
+        "new": "solomillo_hojaldre",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Puntillitas con pasas",
+        "new": "puntillitas",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Sepia con canela",
+        "new": "sepia_canela",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Migas de pan",
+        "new": "migas_pan_maribel",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Tocino fresco con limón",
+        "new": "tocino_limon",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Solomillo con naranja y miel",
+        "new": "solomillo_naranja",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Berenjenas (título incompleto)",
+        "new": "berenjenas",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Pechugas de pollo con uvas",
+        "new": "pechugas_uvas",
+        "section": "Platos principales"
+      },
+      {
+        "title": "Bizcocho tradicional",
+        "new": "bizcocho_trad",
+        "section": "Postres"
+      },
+      {
+        "title": "Bizcocho de yogur",
+        "new": "bizcocho_yogur",
+        "section": "Postres"
+      },
+      {
+        "title": "Flan de café",
+        "new": "flan_cafe",
+        "section": "Postres"
+      },
+      {
+        "title": "Bizcocho de zanahoria",
+        "new": "bizcocho_zanahoria",
+        "section": "Postres"
+      },
+      {
+        "title": "Helado de limón de Flory",
+        "new": "helado_limon",
+        "section": "Postres"
+      },
+      {
+        "title": "Arroz con leche",
+        "new": "arroz_leche",
+        "section": "Postres"
+      },
+      {
+        "title": "Bizcocho con fresas",
+        "new": "bizcocho_fresas",
+        "section": "Postres"
+      },
+      {
+        "title": "Cordiales de Fina",
+        "new": "cordiales",
+        "section": "Postres"
+      },
+      {
+        "title": "Pudin de nueces o almendras",
+        "new": "pudin_nueces",
+        "section": "Postres"
+      },
+      {
+        "title": "Mousse de melocotón",
+        "new": "mousse_melocoton",
+        "section": "Postres"
+      },
+      {
+        "title": "Sopa de almendras",
+        "new": "sopa_almendras",
+        "section": "Postres"
+      },
+      {
+        "title": "Monas de Pascua con patata",
+        "new": "monas_patata",
+        "section": "Postres"
+      },
+      {
+        "title": "Tarta de la abuela",
+        "new": "tarta_abuela",
+        "section": "Postres"
+      },
+      {
+        "title": "Tarta cremosa de turrón",
+        "new": "tarta_turron",
+        "section": "Postres"
+      },
+      {
+        "title": "Tiramisú",
+        "new": "tiramisu_maribel",
+        "section": "Postres"
+      },
+      {
+        "title": "Monas o toñas",
+        "new": "tonas_maribel",
+        "section": "Postres"
+      },
+      {
+        "title": "Bizcocho de piña",
+        "new": "bizcocho_pina_pilar",
+        "section": "Postres"
+      },
+      {
+        "title": "Bizcocho de limón con medidas de vaso",
+        "new": "bizcocho_vaso_limon",
+        "section": "Postres"
+      },
+      {
+        "title": "Vasito tricolor",
+        "new": "vaso_tricolor_pilar",
+        "section": "Postres"
+      },
+      {
+        "title": "Tortitas de plátano",
+        "new": "tortitas_platano",
+        "section": "Postres"
+      },
+      {
+        "title": "Galletas de avena y plátano",
+        "new": "galletas_avena_platano",
+        "section": "Postres"
+      },
+      {
+        "title": "Helado de turrón",
+        "new": "helado_turron",
+        "section": "Postres"
+      },
+      {
+        "title": "Tiramisú de panettone",
+        "new": "tiramisu_panettone",
+        "section": "Postres"
+      },
+      {
+        "title": "Torta de manzana",
+        "new": "torta_manzana",
+        "section": "Postres"
+      }
+    ]
+  }
+]

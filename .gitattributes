@@ -1,0 +1,5 @@
+/recetario-familiar-moderno/recetario-familiar-fondos-y-etiquetas.pdf filter=lfs diff=lfs merge=lfs -text
+/recetario-familiar-moderno/recetario-familiar-ilustraciones-mejoradas.pdf filter=lfs diff=lfs merge=lfs -text
+/recetario-familiar-moderno/recetario-familiar-nuevo-recopilatorio.pdf filter=lfs diff=lfs merge=lfs -text
+/recetario-familiar-moderno/recetario-familiar-recetas-actualizadas.pdf filter=lfs diff=lfs merge=lfs -text
+/recetario-familiar-moderno/recetario-familiar-recetas-compartidas.pdf filter=lfs diff=lfs merge=lfs -text
