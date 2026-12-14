@@ -2,7 +2,7 @@
 
 Lectura automática sin revisar. Puede contener errores importantes de nombres, ingredientes, cantidades y orden. No usar como receta terminada. Cada bloque conserva el nombre de la foto original.
 
-## 1. 3 versiones del ajo blanco.jpeg
+## 1. Ajo blanco con melón + Ajo blanco con melón de Loreto + Ajo blanco con melón de Manolo.jpeg
 
 Ajo blonco con melón
 - Almendras - 150 gr.
@@ -21,7 +21,7 @@ OTrO - Manolo
 1/2 pastilla aveaem pollo
 1 poco ral
 
-## 2. WhatsApp Image 2026-12-13 at 18.11.39 (1).jpeg
+## 2. Huevos escalfados con salmón + Foie envuelto en cecina.jpeg
 
 - Huevos escalfados con cebolle
 - cebollo frita my lina,
@@ -39,7 +39,7 @@ pasarlo x el horko, un
 poco y después queso parmesa
 no
 
-## 3. WhatsApp Image 2026-12-13 at 18.11.39.jpeg
+## 3. Pimientos de piquillo rellenos.jpeg
 
 Pimientos de piquillo relleno
 Iupred.
@@ -67,7 +67,7 @@ sopas
 Verduras Y Ensa
 laaas
 
-## 4. WhatsApp Image 2026-12-13 at 18.11.41 (1).jpeg
+## 4. Musaka de verduras asadas.jpeg
 
 (2po/sonas)
 Moussaka de verduras aladal
@@ -88,7 +88,7 @@ berenjeno + calabacin + cebolla +
 pimiento + ajo. Aceite regar
 200224
 
-## 5. WhatsApp Image 2026-12-13 at 18.11.41.jpeg
+## 5. Gazpacho de cerezas.jpeg
 
 gazpacho de ceretal
 1/2 Kp. cereras
@@ -114,7 +114,7 @@ Verduras Y Ensaladas,
 Pactao-
 Pescan
 
-## 6. WhatsApp Image 2026-12-13 at 18.11.42 (1).jpeg
+## 6. Sopa de bocata de jamón ibérico.jpeg
 
 Sopa de bocoto jamón ibérico
 500 pr. jamón ibérico (dados)
@@ -128,7 +128,7 @@ perciil 1375 gr. note
 tundes lo mantequilla y por
 la cebolla
 
-## 7. WhatsApp Image 2026-12-13 at 18.11.42 (2).jpeg
+## 7. Ajo blanco con melón y variantes.jpeg
 
 Dio blonco con melón
 - Almendras - 150 gr.
@@ -148,7 +148,7 @@ OTrO - Monolo
 1 poco tal
 2202Á
 
-## 8. WhatsApp Image 2026-12-13 at 18.11.42 (3).jpeg
+## 8. Ensalada «El Mercat» + Ensalada de alcachofas de Encarna.jpeg
 
 ENSALADA "EL MERCAT
 Imprestientel:
@@ -173,7 +173,7 @@ ubanac
 l tinel
 Aves
 
-## 9. WhatsApp Image 2026-12-13 at 18.11.42.jpeg
+## 9. Gazpacho verde.jpeg
 
 GAZ PACHO VERDE
 2 calobacines grandel.
@@ -190,7 +190,7 @@ Pic. Dejor reposar en lo nevera
 1 dia para otro. Conregir de
 aceit , sal. , vinople. Semir
 
-## 10. WhatsApp Image 2026-12-13 at 18.11.43 (1).jpeg
+## 10. Crema de coliflor + Espinacas con feta y pasta filo.jpeg
 
 Hervir
 lo coliflor → 'minios
@@ -227,7 +227,7 @@ Aves
 Pasteles,
 ,elas
 
-## 11. WhatsApp Image 2026-12-13 at 18.11.43 (2).jpeg
+## 11. Causa limeña.jpeg
 
 Causa limenz
 2 patzlas medianal
@@ -251,7 +251,7 @@ la cebolla , el cilantro.
 rezda atu
 4 Patata
 
-## 12. WhatsApp Image 2026-12-13 at 18.11.43.jpeg
+## 12. Ensalada de brevas + Ensalada de Martín Berasategui.jpeg
 
 Ensalada Brevas:
 lechuga
@@ -274,7 +274,7 @@ de serur.
 aceite la fa eta el momento
 ho da ci
 
-## 13. WhatsApp Image 2026-12-13 at 18.11.44 (1).jpeg
+## 13. Arroz a banda con tropezones.jpeg
 
 SALMORRETA Alicantina
 El secreto del buen arroz.
@@ -311,7 +311,7 @@ Este arroz se suele acompañar con alioli.
 Con la colaboración de Cruz Martín Jefe de cocina del
 restaurante "Jumillano" de Alicante
 
-## 14. WhatsApp Image 2026-12-13 at 18.11.44 (2).jpeg
+## 14. Pastel de salmón y espinacas.jpeg
 
 PASTEL SALMON Y ESPINACAS
 Impredienlel
@@ -338,7 +338,7 @@ dia auterios y guardarlo en la
 лелети)
 Untor con el queso eu tado la
 
-## 15. WhatsApp Image 2026-12-13 at 18.11.44 (3).jpeg
+## 15. Pastel de rape y merluza.jpeg
 
 Pastel Rape y Merluza
 Iuprealientes
@@ -357,7 +357,7 @@ a gambas
 -→ Pasar por la sartén las
 • colos de rape y mertura
 
-## 16. WhatsApp Image 2026-12-13 at 18.11.44 (4).jpeg
+## 16. Rodaballo estofado + Pastel de rape y merluza.jpeg
 
 + o menis, al bano maria.
 CLUB INTERCONTINENTAL.
@@ -376,7 +376,7 @@ se mete 160ª ars 10
 Barakhamba Avenue, Connaught Place, New Delhi- 110001, India
 Tet: (91) 11 4444 7777 Fax (91) 11 44441234 newdelhi@interconti.com wwwinte
 
-## 17. WhatsApp Image 2026-12-13 at 18.11.44 (5).jpeg
+## 17. Mero con alioli.jpeg
 
 Mero con alojoli
 + Ingredientel
@@ -392,7 +392,7 @@ Dicoir x encima del mero
 * la porte de la piel el
 al i oli y al horno 3' y 170°
 
-## 18. WhatsApp Image 2026-12-13 at 18.11.44 (6).jpeg
+## 18. Almejas en salsa de pimentón.jpeg
 
 Almejas en salsa de pimentón
 - semejal
@@ -408,7 +408,7 @@ añadir Pimentón Dulce z
 luepo el amargo, y vino
 de oporto picante
 
-## 19. WhatsApp Image 2026-12-13 at 18.11.44.jpeg
+## 19. Crema de coliflor.jpeg
 
 crema de coliflor
 Dupredientes
@@ -425,7 +425,7 @@ los ajos y alma con sal, piriceta
 y aceite de oliva vE.
 Poner al horno calenta a 35'
 
-## 20. WhatsApp Image 2026-12-13 at 18.11.45 (1).jpeg
+## 20. Pastel de boquerón.jpeg
 
 Pastel de bopueror
 - Mora hojaldre refriperada
@@ -444,7 +444,7 @@ SARDIMAS MARINADAS CON HINOJO
 2 limones sal y pimicuta negra
 recien mirido
 
-## 21. WhatsApp Image 2026-12-13 at 18.11.45 (2).jpeg
+## 21. Marmitako.jpeg
 
 Marmitako
 1/2 Ahin / boreto
@@ -459,7 +459,7 @@ tomate
 Vino blonco
 bravoly, aceite sal.
 
-## 22. WhatsApp Image 2026-12-13 at 18.11.45 (3).jpeg
+## 22. Sardinas al microondas + Atún sashimi.jpeg
 
 Bretalaut
 Sardinas al microondal
@@ -477,7 +477,7 @@ Macevar en aceite y salsa soja.
 Servir con sésamo.
 R2 0222
 
-## 23. WhatsApp Image 2026-12-13 at 18.11.45 (4).jpeg
+## 23. Solomillos en escabeche.jpeg
 
 Solomillis en escabeche
 Inpredientel
@@ -500,7 +500,7 @@ somero o tomillo.
 filetes
 Aves
 
-## 24. WhatsApp Image 2026-12-13 at 18.11.45.jpeg
+## 24. Bacalao a la vizcaína.jpeg
 
 Bacalao a lo vizcaina
 Tuprorientes
@@ -521,7 +521,7 @@ despacio, cuanto delten haja /vansuial
 1/2 hora
 00c25s
 
-## 25. WhatsApp Image 2026-12-13 at 18.11.46 (1).jpeg
+## 25. Musaka de carne.jpeg
 
 NOn
 Musaka
@@ -549,7 +549,7 @@ etas
 Postres
 Otros
 
-## 26. WhatsApp Image 2026-12-13 at 18.11.46 (2).jpeg
+## 26. Espaldilla de ternera.jpeg
 
 VI
 Joven
@@ -576,7 +576,7 @@ Pasteles,
 Pai
 rOS
 
-## 27. WhatsApp Image 2026-12-13 at 18.11.46 (3).jpeg
+## 27. Solomillo relleno en hojaldre.jpeg
 
 Solomillos rellenos y con
 hojaldre (Ara Ardila)
@@ -605,7 +605,7 @@ sibe el hojaldre
 - -- -
 quooluer.
 
-## 28. WhatsApp Image 2026-12-13 at 18.11.46 (4).jpeg
+## 28. Manitas de cerdo.jpeg
 
 Manilas de cerdo
 - Monitas
@@ -635,7 +635,7 @@ Galletas
 Postres
 Otros
 
-## 29. WhatsApp Image 2026-12-13 at 18.11.46 (5).jpeg
+## 29. Lomo de orza.jpeg
 
 LOMO DE ORZA
 Inored. ana de lomo medallonel
@@ -662,7 +662,7 @@ a que quere
 en el
 22220266
 
-## 30. WhatsApp Image 2026-12-13 at 18.11.46.jpeg
+## 30. Solomillos con azúcar + Solomillo con naranja y miel.jpeg
 
 Silomilles con asucor
 - Solomillis
@@ -682,7 +682,7 @@ maranja, miel y se acupeq
 con espinacas con pitones y
 pasas
 
-## 31. WhatsApp Image 2026-12-13 at 18.22.06.jpeg
+## 31. Pollo de campo al horno.jpeg
 
 POLLO CAMPO AL HORNO
 Poner el pollo entero a macerar
@@ -694,7 +694,7 @@ lado 1 hora, y a 220° 15 mi -_
 nutos, con quill también para
 dorar.
 
-## 32. WhatsApp Image 2026-12-13 at 18.22.07 (1).jpeg
+## 32. Pan integral de espelta.jpeg
 
 Pan
 500 gr. Harina Espellz
@@ -717,7 +717,7 @@ torno precalentado a
 a 180°
 Dejar enfias y en vebara
 
-## 33. WhatsApp Image 2026-12-13 at 18.22.07 (2).jpeg
+## 33. Bizcocho tradicional.jpeg
 
 BIZCOCHO TRADICIONAL
 4 tienes
@@ -744,7 +744,7 @@ precalentarlo el tonio. 45*
 Postres
 Otros
 
-## 34. WhatsApp Image 2026-12-13 at 18.22.07 (3).jpeg
+## 34. Bizcocho de yogur.jpeg
 
 Bizcodro Jogur
 4 huevis
@@ -762,7 +762,7 @@ partida por la mi
 radajas, y x encima las
 n de harauje.
 
-## 35. WhatsApp Image 2026-12-13 at 18.22.07.jpeg
+## 35. Tomate con pimientos y bacalao de Encarna.jpeg
 
 Tomote (Encarna Elda)
 Por-Tomate de bate pera
@@ -781,7 +781,7 @@ Asar los pinuients, pelos
 añadir Dacalao -
 Pasteles,
 
-## 36. WhatsApp Image 2026-12-13 at 18.22.08 (1).jpeg
+## 36. Flan de café.jpeg
 
 Han de café
 Ingredientes
@@ -808,7 +808,7 @@ Mullitas
 1pizca de se
 AceiTe que adunta
 
-## 37. WhatsApp Image 2026-12-13 at 18.22.08 (2).jpeg
+## 37. Bizcocho de zanahoria.jpeg
 
 Bizcocho zanotorial
 4 huevos
@@ -824,7 +824,7 @@ asicor, + pasta zanoloria, +
 harina con la levadur y merchr
 185°C 30 minutos - 0.45' 150°C
 
-## 38. WhatsApp Image 2026-12-13 at 18.22.08 (3).jpeg
+## 38. Bizcocho con fresas.jpeg
 
 Bizcocho con fresal
 Inpredientel
@@ -845,7 +845,7 @@ la levadura y la sal.
 22 200/2
 Horno precaluitedo 180°C 40'
 
-## 39. WhatsApp Image 2026-12-13 at 18.22.08 (4).jpeg
+## 39. Masa de empanada de Aurora + Tortitas de plátano.jpeg
 
 Masa empanada (Aurora
 Ingredientes
@@ -865,7 +865,7 @@ leers
 rugrasant mir, a la sartén.
 2204
 
-## 40. WhatsApp Image 2026-12-13 at 18.22.08.jpeg
+## 40. Bizcocho de limón con medidas de vaso.jpeg
 
 Bizcocho
 4 luens
@@ -892,7 +892,7 @@ Hortio
 Postres
 Otros
 
-## 41. WhatsApp Image 2026-12-13 at 18.22.09 (1).jpeg
+## 41. Sopa de almendras.jpeg
 
 Sopa de almendras
 y caste de almendras (Postelecias )
@@ -914,7 +914,7 @@ con su rebamado de
 дернены, со шо
 pau (custol)
 
-## 42. WhatsApp Image 2026-12-13 at 18.22.09 (2).jpeg
+## 42. Mousse de melocotón.jpeg
 
 Mousse melocotón
 - Melocotores - 700 sr.
@@ -934,7 +934,7 @@ de huevo, alente
 -
 ner
 
-## 43. WhatsApp Image 2026-12-13 at 18.22.09 (3).jpeg
+## 43. Vasito tricolor + Galletas de avena y plátano + Helado de turrón.jpeg
 
 Vato tu colos (Pilor Dotan)
 1°- Base mermelado erandonos o
@@ -958,7 +958,7 @@ c2a2
 luer
 ner
 
-## 44. WhatsApp Image 2026-12-13 at 18.22.09 (4).jpeg
+## 44. Magdalenas de tía Pepita.jpeg
 
 Dio desfortal (dici) Pepitos
 12 Aceite 5a0 ob a
@@ -975,7 +975,7 @@ Recalentar el homo a 150°+
 5
 m
 
-## 45. WhatsApp Image 2026-12-13 at 18.22.09.jpeg
+## 45. Helado de limón de Flory + Arroz con leche.jpeg
 
 Helaolo limon → Flony -
 4 limones
@@ -1002,7 +1002,7 @@ fuer
 ner
 Otros
 
-## 46. WhatsApp Image 2026-12-13 at 18.22.10 (1).jpeg
+## 46. Cordiales de Fina.jpeg
 
 cordistes (Recete tina)
 supredientel
@@ -1018,7 +1018,7 @@ Poner sobre obleas
 U
 le
 
-## 47. WhatsApp Image 2026-12-13 at 18.22.10 (2).jpeg
+## 47. Tarta de queso de La Viña.jpeg
 
 TARTA QUESO (RESTauRute Lo ViùG
 Pilar Daban
@@ -1038,7 +1038,7 @@ Weer los Lues, ta de suelo
 homo
 40 m;
 
-## 48. WhatsApp Image 2026-12-13 at 18.22.10 (3).jpeg
+## 48. Pudin de nueces o almendras.jpeg
 
 Prain de nueces chendial
 250 gr. mueces peladas/ ahuendrs
@@ -1059,7 +1059,7 @@ su el Molde. Al Daño
 a la never ]
 des volder
 
-## 49. WhatsApp Image 2026-12-13 at 18.22.10 (4).jpeg
+## 49. Buñuelos de la prima Paqui.jpeg
 
 Bunveles (prisa Papoi)
 Тир.
@@ -1087,7 +1087,7 @@ manteça x manteprilla .
 suer
 mer
 
-## 50. WhatsApp Image 2026-12-13 at 18.22.10.jpeg
+## 50. Sorbete de limón de Paqui.jpeg
 
 Sorbete limón (Paqui Pira)
 - Hielo Triturar con piel 1 limón
@@ -1098,7 +1098,7 @@ le quito 1 cucharada sopera
 1º hielo y piel limón y
 luepo resto
 
-## 51. WhatsApp Image 2026-12-13 at 18.22.11 (1).jpeg
+## 51. Tocino fresco con limón.jpeg
 
 al Tocino Presco
 Prerte limon y sal,
@@ -1118,7 +1118,7 @@ u de hilo
 Heme durante 1 hora
 cebillor los dientel x S'rumuter
 
-## 52. WhatsApp Image 2026-12-13 at 18.22.11.jpeg
+## 52. Jabón (no es receta de cocina).jpeg
 
 Jabòn
 3 Lilm aceite recidado para
@@ -1134,7 +1134,7 @@ los brick de leche , ponerlo
 a secar, más o menn 2
 meses.
 
-## 53. WhatsApp Image 2026-12-13 at 18.33.20.jpeg
+## 53. Tiramisú de panettone.jpeg
 
 Postres navideños con
 Tunon o panettone
@@ -1166,7 +1166,7 @@ crema.
 de
 mueve
 
-## 54. WhatsApp Image 2026-12-13 at 18.33.29.jpeg
+## 54. Gazpacho de pepino.jpeg
 
 URI
 - gazpacho pepino
@@ -1181,7 +1181,7 @@ Aceite
 Todo a la batidora, como
 cualquier satparo
 
-## 55. WhatsApp Image 2026-12-13 at 18.33.47.jpeg
+## 55. Quiche de verduras + Ensalada con pollo.jpeg
 
 Quiche verduras
 (Instagram)
@@ -1210,7 +1210,7 @@ Pollo a tro
 miel
 y viv
 
-## 56. WhatsApp Image 2026-12-13 at 18.34.38.jpeg
+## 56. Gazpacho de sandía + Crema fría de maíz y feta.jpeg
 
 minutos.
 que el h
@@ -1287,7 +1287,7 @@ illas. La corteza es ravadal
 le provenir de Almería
 DE AGOSTO DEL 2014 | MAGAZINE 157 |
 
-## 57. WhatsApp Image 2026-12-13 at 18.34.39.jpeg
+## 57. Gazpacho de tomate y albaricoque.jpeg
 
 . lo apreo
 la
@@ -1339,7 +1339,7 @@ queso en daditos, los picos
 O regañás y unas hojas de
 albahaca.
 
-## 58. WhatsApp Image 2026-12-13 at 18.35.57.jpeg
+## 58. Potaje de garbanzos y acelgas.jpeg
 
 Polaje garbantos
 Мами
@@ -1369,7 +1369,7 @@ puere añadir 1 Lunevo
 duro x persolo.
 cale to los cuezo 10 eu el risuo
 
-## 59. WhatsApp Image 2026-12-13 at 18.36.26.jpeg
+## 59. Puntillitas con pasas + Sepia con canela.jpeg
 
 Punitillal (calamares uy repuens
 Zugredientes
@@ -1411,7 +1411,7 @@ este
 era dra -
 do el alcoleol , sacarlo
 
-## 60. arroz bogavante 2.jpeg
+## 60. Arroz con bogavante (2).jpeg
 
 NOn
 con las caberas de gambal/
@@ -1424,7 +1424,7 @@ salunea, coe el colito
 hacer el anoz añadir
 el bogavaite
 
-## 61. arroz bovagante 1.jpeg
+## 61. Arroz con bogavante (1).jpeg
 
 Para 6
 1/2 кр Воли (Eucone )
@@ -1450,7 +1450,7 @@ Aves
 Pra Verduras Y Ensaladas,
 Poctio-
 
-## 62. arroz con bacalao y garbanzos belen.jpeg
+## 62. Arroz con bacalao y garbanzos.jpeg
 
 Manio
 Anoz con Dacalao y Salbaul
@@ -1464,7 +1464,7 @@ Le
 los
 My
 
-## 63. arroz en costra 1.jpeg
+## 63. Arroz con costra (1).jpeg
 
 Amoz con costra - (Rosario Paredes)
 Tuprodientes
@@ -1488,7 +1488,7 @@ colito, colorante, reservar une tuote
 tomote reservado a por otra ver a
 hemir, *
 
-## 64. arroz en costra 2.jpeg
+## 64. Arroz con costra (2).jpeg
 
 - cuando empieza
 anot
@@ -1517,7 +1517,7 @@ Pasteles,
 Panecillos & Galletas
 Postres
 
-## 65. atun en escabeche 1.jpeg
+## 65. Atún en escabeche (1).jpeg
 
 Atún en escobeche
 Iupreohentel
@@ -1533,7 +1533,7 @@ del peso del atún
 - Vino dalenco bueno
 → Poco de agua.
 
-## 66. atun en escabeche 2 y otra receta.jpeg
+## 66. Atún en escabeche + Ceviche de langostinos.jpeg
 
 Pochar la cebolla hosta 9
 asté bien pita, sacorlo y en
@@ -1560,7 +1560,7 @@ exo y sil. Dejorlauti
 • aj0
 apularel aceite
 
-## 67. bizcocho de higos 1.jpeg
+## 67. Bizcocho de higos (1).jpeg
 
 cadena ser.
 - Bizcocho de lipos (Martin Bers)
@@ -1587,7 +1587,7 @@ enter
 Postres
 Otros
 
-## 68. bizcocho de higos 2.jpeg
+## 68. Bizcocho de higos (2).jpeg
 
 batimos 1 minuto. A continuación
 poro a poco la leche y trabajar
@@ -1629,7 +1629,7 @@ Homo precalentado / bajar tempe
 ner
 SOM
 
-## 70. coca de mollitas 1.jpeg
+## 70. Coca de mollitas + Torta de manzana.jpeg
 
 Coca de
 mollitas
@@ -1660,7 +1660,7 @@ mantanos, para ador Mor.
 Todo al molde 40' al lomo
 o menos, precalentado.
 
-## 71. coca de mollitas 2.jpeg
+## 71. Coca de mollitas (2).jpeg
 
 lave
 lica
@@ -1692,7 +1692,7 @@ e ir formondo mipal
 a 180°
 senit.
 
-## 72. cocido belen.jpeg
+## 72. Cocido de mamá.jpeg
 
 COLIDO MAMA
 Ingredientes
@@ -1720,7 +1720,7 @@ mercos y al caldo
 las
 No
 
-## 73. dos de belen.jpeg
+## 73. Patatas con ternera, pavo o pollo + Sopa de menudillos de mamá.jpeg
 
 Patatas cou timom/ pavo /pollo
 Jugradientes
@@ -1781,7 +1781,7 @@ arcite me-
 madillos,
 el ligado
 
-## 74. informacion extra sardinas marinadas con hinojo.jpeg
+## 74. Sardinas marinadas con hinojo.jpeg
 
 Tostar las semillas, liperimente;
 en 1 sartéu, titurar eu el
@@ -1799,7 +1799,7 @@ sardinal. Cubrirlos con plástico
 y reservar una hora eu la
 mevera.
 
-## 75. lentejas belen.jpeg
+## 75. Lentejas de mamá.jpeg
 
 Lentejas (manio)
 garbauli
@@ -1829,7 +1829,7 @@ piciento, añadir apva
 Más o menos 1 hora y
 media de coción.
 
-## 76. masa de coca de maria 1.jpeg
+## 76. Masa de coca de María (1).jpeg
 
 Masa coca de Moris
 Inpredientes
@@ -1852,7 +1852,7 @@ compaRa y a lo bandeja del
 er
 Utros
 
-## 77. masa de coca de maria 2 y galletas belen.jpeg
+## 77. Masa de coca de María + Galletas de mamá.jpeg
 
 honeo 180° 45!
 Arriba pover verdeeras, o
@@ -1877,7 +1877,7 @@ al hono
 precalente 180°
 Pasar 1 pincel con apvaramiba y abajo
 
-## 78. migas 1.jpeg
+## 78. Migas de pan (1).jpeg
 
 Mige
 500 g.
@@ -1903,7 +1903,7 @@ Ver en cuando.
 acerte juve la pareda y el chorro nove
 que esten bien dorados Reseralos
 
-## 79. migas 2.jpeg
+## 79. Migas de pan (2).jpeg
 
 3/ Incoepare el pau huerado a
 fuego medio, Ve Remariendo y
@@ -1919,7 +1919,7 @@ Un pa de minitos se sirean
 servir en un peite de larro l
 listo par cover. --
 
-## 80. monas de pascua 1.jpeg
+## 80. Monas de Pascua con patata (1).jpeg
 
 Monas de Pascua (con palete)
 180 gr. azúcar
@@ -1943,7 +1943,7 @@ Poner lo moja eu
 1 Dol mante
 dejar reposar 30/40 minutes
 
-## 81. monas de pascua 2.jpeg
+## 81. Monas de Pascua con patata (2).jpeg
 
 SC
 [e.
@@ -1957,7 +1957,7 @@ el volumen en un sitio sin Soniet
 8 Hornear a 180° 15/20 міл.
 9 Se puere poner luevo
 
-## 82. pastel teresa.jpeg
+## 82. Pastel de Teresa Zaplana.jpeg
 
 or Paz Alvarez
 otografía de Ray García
@@ -2013,7 +2013,7 @@ Nes
 Borajeros consistiento
 sepache, lebollo, piliast
 
-## 84. pavo navidad 1.jpeg
+## 84. Pavo de Navidad + Pechugas de pollo con uvas.jpeg
 
 Pechugas pollo compo/costonal
 Salta
@@ -2033,7 +2033,7 @@ pre gras pas rallado, + ajo
 sal y pimiento x fuera, +
 SOM
 
-## 85. pavo navidad 2.jpeg
+## 85. Pavo de Navidad (2).jpeg
 
 monteca x Puera del pavo
 (o manlepville con especial)
@@ -2050,7 +2050,7 @@ se horno - 1 hora 180°, abrit
 1hora y media a 180.
 Servir con compote de manzana.
 
-## 86. pimientos asados maribel y otra.jpeg
+## 86. Pimientos asados con boquerones + Carpaccio de tomate.jpeg
 
 Pimieuts arados
 Jugradienter
@@ -2088,7 +2088,7 @@ Doce u
 del
 salo
 
-## 87. pisto tia paqui.jpeg
+## 87. Pisto de tía Paqui.jpeg
 
 Pisto tia paqui
 2 Precientos Rojol
@@ -2112,7 +2112,7 @@ a este el taute en el deste
 agrega todas y dela
 del au 10 mite y
 
-## 88. pollo al curry 1.jpeg
+## 88. Pollo al curry (1).jpeg
 
 POLLO AL CURRY
 - Pollo 4 contramuslos destuesados
@@ -2133,7 +2133,7 @@ descorazouar los manzanos.
 Portar la cebolla zañadir
 222254
 
-## 89. pollo al curry 2.jpeg
+## 89. Pollo al curry (2).jpeg
 
 la manzana
 Incorporar la harina, sin parar
@@ -2173,7 +2173,7 @@ ara la comida
 bien y añadirlo y apapor el luelo
 Aves
 
-## 91. potaje garbanzos belen.jpeg
+## 91. Potaje de garbanzos de mamá.jpeg
 
 - Potaje de garbauzos (Mama)
 - Inpretientes
@@ -2201,7 +2201,7 @@ retirar. USTO
 Aves
 Pasteles,
 
-## 92. pularda 1.jpeg
+## 92. Pularda rellena de Carmen (1).jpeg
 
 o Pollo
 Poularda/ rellena (Carmen )
@@ -2223,7 +2223,7 @@ de vino blonco
 pollo de corral , sal
 1 tomate mediano
 
-## 93. pularda 2.jpeg
+## 93. Pularda rellena de Carmen (2).jpeg
 
 Tu nua casuela graule porer el
 aceite y los verdural cortados en
@@ -2243,7 +2243,7 @@ le falte un poco para hoor sacarle
 del recipiente y escumido meterla al
 horro a Puepo lo suficientemente
 
-## 94. pularda 3.jpeg
+## 94. Pularda rellena de Carmen (3).jpeg
 
 PULARDA RELLENA (2)
 fuerte para q se dore. Se puerte
@@ -2263,7 +2263,7 @@ se estó cociendo como después
 Se puede acompañar con puró
 de manzana o de costaùul.
 
-## 95. tarta cremosa de turron 1.jpeg
+## 95. Tarta cremosa de turrón (1).jpeg
 
 e -
 Lle
@@ -2293,7 +2293,7 @@ metala de su juterio, verter toda la
 40'
 5 Rhiar a tempestur ambule
 
-## 96. tarta cremosa de turron 2.jpeg
+## 96. Tiramisú de panettone (2).jpeg
 
 66. Tucorporar los cloras
 punto de nieve a la mutola
@@ -2315,7 +2315,7 @@ repite las co pas.
 polvo
 10. Espolvorea cacao puro eu
 
-## 97. tarta de la abuela 1.jpeg
+## 97. Tarta de la abuela (1).jpeg
 
 TARTA ABUELA
 Jupredientes
@@ -2340,7 +2340,7 @@ caudale y remover poco a poco
 pomada
 que ala una
 
-## 98. tarta de la abuela 2.jpeg
+## 98. Tarta de la abuela (2).jpeg
 
 3°. Cuando tenpaus el croco
 la pudido a ali u
@@ -2387,7 +2387,7 @@ Bizcocho de pinzi (Pilar Deban )
 - 125 gr. azúcar
 - 100 gr. mantepvilla
 
-## 100. tortas de calabaza de gracia.jpeg
+## 100. Tortas de calabaza + Chips de plátano maduro.jpeg
 
 TORTAS DE CALABAZA (tin fraule
 - Calabaza - asado -

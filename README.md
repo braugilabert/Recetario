@@ -38,11 +38,11 @@ Los dibujos de la versión familiar representan platos, ingredientes y utensilio
 
 La edición de trabajo reúne las recetas por familia y dentro de cada apartado las ordena en entrantes, platos principales y postres. Incluye páginas decoradas para añadir recetas a mano y señala los datos que necesitan confirmación.
 
-- [Ver el recetario familiar actual en PDF](recetario-familiar-moderno/recetario-familiar-recetas-actualizadas.pdf).
+- [Ver el recetario familiar actual en PDF](recetario-familiar-moderno/recetario-familiar-teresa-diciembre.pdf).
 - [Consultar los textos de las recetas incorporadas](recetario-familiar-moderno/datos/recetas-maribel-cotejadas.json) y el [orden del libro](recetario-familiar-moderno/datos/grupos-nueva-edicion-parcial.json).
 - [Ver las ilustraciones](recetario-familiar-moderno/ilustraciones/), incluidos los originales y las versiones con fondo blanco.
 
-La carpeta `recetario-familiar-moderno` está organizada en `ilustraciones`, `codigo`, `datos` y `maquetacion`; los PDF permanecen en la carpeta principal. Los datos JSON pueden editarse para preparar cambios posteriores. La generación del PDF actual usa el script Swift de `maquetacion` y requiere macOS; las maquetas HTML corresponden a etapas anteriores y no recogen automáticamente todas las recetas actuales.
+La carpeta `recetario-familiar-moderno` está organizada en `ilustraciones`, `codigo`, `datos` y `maquetacion`; los PDF permanecen en la carpeta principal. Los datos JSON pueden editarse para preparar cambios posteriores. Las tres últimas recetas de Teresa están en `datos/recetas-teresa-diciembre.json`; el PDF que las incorpora se ha montado a partir de la edición anterior. La generación del PDF actual usa el script Swift de `maquetacion` y requiere macOS; las maquetas HTML corresponden a etapas anteriores y no recogen automáticamente todas las recetas actuales.
 
 ## Maquetas y referencias
 
