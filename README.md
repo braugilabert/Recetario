@@ -38,7 +38,7 @@ Los dibujos de la versión familiar representan platos, ingredientes y utensilio
 
 La edición de trabajo reúne las recetas por familia y dentro de cada apartado las ordena en entrantes, platos principales y postres. Incluye páginas decoradas para añadir recetas a mano y señala los datos que necesitan confirmación.
 
-- [Ver el recetario familiar actual en PDF](recetario-familiar-moderno/recetario-familiar-ingredientes-ordenados.pdf).
+- [Ver el recetario familiar actual en PDF](recetario-familiar-moderno/recetario-familiar-revision-familiar.pdf).
 - [Abrir el borrador editable de textos](recetario-familiar-moderno/borrador-de-textos-editable.html) (para revisar; no regenera todav?a el PDF ilustrado).
 - [Instrucciones y limitaciones del borrador](recetario-familiar-moderno/codigo/LEEME.md).
 - [Consultar los textos de las recetas incorporadas](recetario-familiar-moderno/datos/recetas-maribel-cotejadas.json) y el [orden del libro](recetario-familiar-moderno/datos/grupos-nueva-edicion-parcial.json).

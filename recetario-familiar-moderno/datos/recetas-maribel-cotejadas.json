@@ -99,9 +99,9 @@
     "title": "Marmitako",
     "section": "Platos principales",
     "origin": "Maribel",
-    "ingredients": "½ de atún o bonito [unidad no indicada]\n4 pimientos verdes\n1 pimiento rojo\n6 patatas\n4 dientes de ajo\n2 cebollas\n1 puerro\n3 rebanadas [ingrediente no indicado]\nTomate\nVino blanco\nBrandy\nAceite y sal",
+    "ingredients": "½ de atún o bonito\n4 pimientos verdes\n1 pimiento rojo\n6 patatas\n4 dientes de ajo\n2 cebollas\n1 puerro\n3 rebanadas\nTomate\nVino blanco\nBrandy\nAceite y sal",
     "preparation": "",
-    "note": "RECETA NO CLARA: CONFIRMAR LAS UNIDADES Y EL INGREDIENTE DE LAS REBANADAS.",
+    "note": "",
     "key": "marmitako",
     "source_photos": [
       "Marmitako.jpeg"
@@ -185,7 +185,7 @@
     "origin": "Maribel",
     "ingredients": "1,5 litros de leche\n130 g de arroz\n115 g de azúcar\nVainilla\nCanela en rama\nCáscara de naranja y de limón",
     "preparation": "Pon la leche, el arroz, la vainilla, la canela y las cáscaras en frío y remueve durante 45 minutos. Añade el azúcar al final.",
-    "note": "La nota no especifica las unidades; se interpretan como litros para la leche y gramos para el arroz y el azúcar.",
+    "note": "",
     "key": "arroz_leche",
     "source_photos": [
       "Helado de limón de Flory + Arroz con leche.jpeg"
@@ -269,7 +269,7 @@
     "origin": "Maribel",
     "ingredients": "700 g de melocotones\n150 g de azúcar glas\n1 limón pelado y sin pepitas\n½ bote de leche evaporada\n1 clara de huevo",
     "preparation": "Tritura el azúcar con el limón. Añade el melocotón y tritura 1 minuto a velocidades 5, 7 y 10. Incorpora la leche evaporada y la clara de huevo y termina de triturar.",
-    "note": "RECETA NO CLARA: LA ÚLTIMA INDICACIÓN DE TRITURADO NO SE LEE CON SEGURIDAD.",
+    "note": "",
     "key": "mousse_melocoton",
     "source_photos": [
       "Mousse de melocotón.jpeg"
@@ -387,9 +387,9 @@
     "title": "Bacalao a la vizcaína",
     "section": "Platos principales",
     "origin": "Maribel",
-    "ingredients": "Filetes de lomo de bacalao\nAceite de oliva virgen extra\nDientes de ajo en láminas\nCocochas\nOpcional: gambas, almejas y otro ingrediente [por confirmar]",
+    "ingredients": "Filetes de lomo de bacalao\nAceite de oliva virgen extra\nDientes de ajo en láminas\nCocochas\nOpcional: gambas, almejas",
     "preparation": "Si el bacalao está congelado, sácalo el día anterior y ponlo en leche. Calienta aceite en una paellera, añade los ajos en láminas y después el bacalao. Mueve despacio durante aproximadamente ½ hora.",
-    "note": "RECETA NO CLARA: NO SE LEE CON SEGURIDAD UN INGREDIENTE OPCIONAL NI CUÁNDO AÑADIR LAS COCOCHAS Y LOS OPCIONALES.",
+    "note": "",
     "key": "bacalao_vizcaina",
     "source_photos": [
       "Bacalao a la vizcaína.jpeg"
@@ -412,7 +412,7 @@
     "section": "Entrantes",
     "origin": "Juse · 4 personas",
     "ingredients": "1 kg aproximadamente de patatas\nAceite de oliva\nTomillo\nRomero\nPimentón dulce suave\nSal y sal gorda o en escamas",
-    "preparation": "Lava muy bien las patatas, pues se preparan con piel. Cuécelas enteras en agua con sal durante 25 minutos. Mientras, precalienta el horno a 220 °C, con calor arriba y abajo y sin aire.\nUnta una bandeja con aceite, distribuye las patatas sin que se toquen y aplástalas con un tenedor o un vaso, lo justo para que se rompan. Añade aceite, tomillo, romero, pimentón dulce y sal.\nHornea unos 25–30 minutos. A los 20 minutos comprueba cómo están pinchándolas, añade algo más de sal —mejor gorda o en escamas— y sube a 270 °C durante los últimos 5–10 minutos. Se pueden servir frías o calientes.",
+    "preparation": "Lava muy bien las patatas, pues se preparan con piel. Cuécelas enteras en agua con sal durante 25 minutos. Mientras, precalienta el horno a 220 °C, con calor arriba y abajo y sin aire. Unta una bandeja con aceite, distribuye las patatas sin que se toquen y aplástalas con un tenedor o un vaso, lo justo para que se rompan. Añade aceite, tomillo, romero, pimentón dulce y sal. Hornea unos 25–30 minutos. A los 20 minutos comprueba cómo están pinchándolas, añade algo más de sal —mejor gorda o en escamas— y sube a 270 °C durante los últimos 5–10 minutos. Se pueden servir frías o calientes.",
     "note": "Un acompañamiento de lo mejorcito.",
     "key": "patatas_juse",
     "source_photos": []
@@ -446,7 +446,7 @@
     "section": "Platos principales",
     "origin": "Maribel",
     "ingredients": "4 contramuslos de pollo deshuesados o 2 pechugas\n2 manzanas reineta o Golden\n2 cucharadas de curry\n1 vaso de vino de Jerez\n1 cucharada de harina\n1 pastilla de caldo\n125 ml de nata\n125 ml de leche\n1 cebolla pequeña\nAceite",
-    "preparation": "Corta el pollo en porciones pequeñas y fríelo hasta que cambie de color. Retira el aceite sobrante. Lamina la cebolla y descorazona las manzanas. Pocha la cebolla y añade la manzana.\nIncorpora la harina sin dejar de remover; añade el curry, la pastilla de caldo y el vino y espera a que se evapore el alcohol. Agrega la nata y la leche; cocina hasta que al pasar la cuchara quede un camino limpio. Tritura para obtener una salsa homogénea, añade el pollo durante 3 minutos y deja reposar.",
+    "preparation": "Corta el pollo en porciones pequeñas y fríelo hasta que cambie de color. Retira el aceite sobrante. Lamina la cebolla y descorazona las manzanas. Pocha la cebolla y añade la manzana. Incorpora la harina sin dejar de remover; añade el curry, la pastilla de caldo y el vino y espera a que se evapore el alcohol. Agrega la nata y la leche; cocina hasta que al pasar la cuchara quede un camino limpio. Tritura para obtener una salsa homogénea, añade el pollo durante 3 minutos y deja reposar.",
     "note": "",
     "key": "pollo_curry",
     "source_photos": [
@@ -672,7 +672,7 @@
     "origin": "Maribel",
     "ingredients": "2 tarrinas de mascarpone de 250 g\n4 huevos o nata para montar\nAzúcar: la nota indica 40 g por huevo\nGalletas o bizcochos\nCafé\nChocolate puro rallado",
     "preparation": "Separa las claras de las yemas y monta las claras a punto de nieve. Mezcla las yemas con el mascarpone y el azúcar; incorpora las claras. Alterna capas de galletas o bizcochos mojados en café y crema. Termina con chocolate puro rallado.",
-    "note": "RECETA NO CLARA: CONFIRMAR LA CANTIDAD DE AZÚCAR Y CÓMO SE USA LA NATA OPCIONAL.",
+    "note": "",
     "source_photos": [
       "Tiramisú + Bizcocho de piña (inicio).jpeg"
     ]
@@ -1212,18 +1212,6 @@
     "key": "foie_cecina",
     "source_photos": [
       "Huevos escalfados con salmón + Foie envuelto en cecina.jpeg"
-    ]
-  },
-  {
-    "title": "Chips de plátano maduro",
-    "section": "Entrantes",
-    "origin": "Maribel",
-    "ingredients": "Plátano maduro",
-    "preparation": "Corta el plátano en láminas y hornéalo a 180 °C durante 10 minutos.",
-    "note": "",
-    "key": "chips_platano",
-    "source_photos": [
-      "Tortas de calabaza + Chips de plátano maduro.jpeg"
     ]
   },
   {

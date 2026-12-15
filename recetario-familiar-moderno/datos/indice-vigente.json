@@ -1,5 +1,5 @@
 {
-  "pdf": "recetario-familiar-ensaladas-juntas.pdf",
+  "pdf": "recetario-familiar-textos-revisados.pdf",
   "index": [
     {
       "type": "group",
@@ -496,11 +496,6 @@
       "type": "recipe",
       "title": "Ceviche de langostinos",
       "page": 100
-    },
-    {
-      "type": "recipe",
-      "title": "Chips de plátano maduro",
-      "page": 101
     },
     {
       "type": "recipe",

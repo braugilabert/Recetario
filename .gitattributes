@@ -27,3 +27,8 @@
 /recetario-familiar-moderno/recetario-familiar-ensaladas-juntas.pdf filter=lfs diff=lfs merge=lfs -text
 /recetario-familiar-moderno/recetario-familiar-solomillos-ilustrados.pdf filter=lfs diff=lfs merge=lfs -text
 /recetario-familiar-moderno/recetario-familiar-ingredientes-ordenados.pdf filter=lfs diff=lfs merge=lfs -text
+/recetario-familiar-moderno/recetario-familiar-cambios-en-curso.pdf filter=lfs diff=lfs merge=lfs -text
+/recetario-familiar-moderno/recetario-familiar-copia-trabajo.pdf filter=lfs diff=lfs merge=lfs -text
+/recetario-familiar-moderno/recetario-familiar-corregido.pdf filter=lfs diff=lfs merge=lfs -text
+/recetario-familiar-moderno/recetario-familiar-revision-familiar.pdf filter=lfs diff=lfs merge=lfs -text
+/recetario-familiar-moderno/recetario-familiar-textos-revisados.pdf filter=lfs diff=lfs merge=lfs -text
