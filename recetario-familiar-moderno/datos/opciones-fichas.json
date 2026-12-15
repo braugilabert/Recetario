@@ -1,0 +1,25 @@
+{
+  "mostrar_categoria_y_autor_en_fichas": false,
+  "preparaciones_con_lineas": [
+    {
+      "pagina": 14,
+      "titulo": "Croquetas de bacalao"
+    },
+    {
+      "pagina": 45,
+      "titulo": "Bizcocho de tía Gracia"
+    },
+    {
+      "pagina": 47,
+      "titulo": "Rollos de vino de tía Gracia"
+    },
+    {
+      "pagina": 111,
+      "titulo": "Marmitako"
+    },
+    {
+      "pagina": 135,
+      "titulo": "Helado de turrón"
+    }
+  ]
+}

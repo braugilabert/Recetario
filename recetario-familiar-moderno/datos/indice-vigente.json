@@ -1,0 +1,714 @@
+{
+  "pdf": "recetario-familiar-ensaladas-juntas.pdf",
+  "index": [
+    {
+      "type": "group",
+      "title": "Recetas de Mamá (Yaya Belén)",
+      "page": 10
+    },
+    {
+      "type": "category",
+      "title": "Entrantes"
+    },
+    {
+      "type": "recipe",
+      "title": "Croquetas de bacalao",
+      "page": 11
+    },
+    {
+      "type": "recipe",
+      "title": "Croquetas de carne",
+      "page": 12
+    },
+    {
+      "type": "recipe",
+      "title": "Croquetas de huevo duro",
+      "page": 13
+    },
+    {
+      "type": "recipe",
+      "title": "Sopa de menudillos de mamá",
+      "page": 14
+    },
+    {
+      "type": "category",
+      "title": "Platos principales"
+    },
+    {
+      "type": "recipe",
+      "title": "Libro de ternera",
+      "page": 15
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz con pie y oreja",
+      "page": 16
+    },
+    {
+      "type": "recipe",
+      "title": "Gachamiga",
+      "page": 17
+    },
+    {
+      "type": "recipe",
+      "title": "Gazpachos manchegos",
+      "page": 18
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz con pollo",
+      "page": 19
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz con pescado",
+      "page": 20
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz tonto",
+      "page": 21
+    },
+    {
+      "type": "recipe",
+      "title": "Redondo de ternera",
+      "page": 22
+    },
+    {
+      "type": "recipe",
+      "title": "Patatas con pimiento",
+      "page": 23
+    },
+    {
+      "type": "recipe",
+      "title": "Patatas del yayo con huevos",
+      "page": 24
+    },
+    {
+      "type": "recipe",
+      "title": "Pisto de la yaya",
+      "page": 25
+    },
+    {
+      "type": "recipe",
+      "title": "Potaje blanco de mamá",
+      "page": 26
+    },
+    {
+      "type": "recipe",
+      "title": "Lentejas de mamá",
+      "page": 27
+    },
+    {
+      "type": "recipe",
+      "title": "Potaje de garbanzos de mamá",
+      "page": 27
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz con bacalao y garbanzos",
+      "page": 28
+    },
+    {
+      "type": "recipe",
+      "title": "Potaje de garbanzos y acelgas",
+      "page": 29
+    },
+    {
+      "type": "recipe",
+      "title": "Cocido de mamá",
+      "page": 30
+    },
+    {
+      "type": "recipe",
+      "title": "Patatas con ternera, pavo o pollo",
+      "page": 31
+    },
+    {
+      "type": "category",
+      "title": "Postres"
+    },
+    {
+      "type": "recipe",
+      "title": "Buñuelos de viento",
+      "page": 32
+    },
+    {
+      "type": "recipe",
+      "title": "Galletas de mamá",
+      "page": 33
+    },
+    {
+      "type": "group",
+      "title": "Recetas de Almansa (Tía Maruja, Tía Pepita, Tía Gracia y Prima Paqui)",
+      "page": 35
+    },
+    {
+      "type": "category",
+      "title": "Entrantes"
+    },
+    {
+      "type": "recipe",
+      "title": "Patatas gratinadas de tía Gracia",
+      "page": 36
+    },
+    {
+      "type": "category",
+      "title": "Postres"
+    },
+    {
+      "type": "recipe",
+      "title": "Flan de huevo de tía Maruja",
+      "page": 37
+    },
+    {
+      "type": "recipe",
+      "title": "Pudin de manzanas de tía Gracia",
+      "page": 38
+    },
+    {
+      "type": "recipe",
+      "title": "Buñuelos de la prima Paqui",
+      "page": 39
+    },
+    {
+      "type": "recipe",
+      "title": "Sorbete de limón de Paqui",
+      "page": 40
+    },
+    {
+      "type": "recipe",
+      "title": "Tortas de calabaza de tía Gracia",
+      "page": 41
+    },
+    {
+      "type": "recipe",
+      "title": "Bizcocho de tía Gracia",
+      "page": 42
+    },
+    {
+      "type": "recipe",
+      "title": "Magdalenas de tía Pepita",
+      "page": 43
+    },
+    {
+      "type": "recipe",
+      "title": "Rollos de vino de tía Gracia",
+      "page": 44
+    },
+    {
+      "type": "group",
+      "title": "Recetas de Teresa (Manolo)",
+      "page": 46
+    },
+    {
+      "type": "category",
+      "title": "Entrantes"
+    },
+    {
+      "type": "recipe",
+      "title": "Empanada de tomate",
+      "page": 47
+    },
+    {
+      "type": "category",
+      "title": "Platos principales"
+    },
+    {
+      "type": "recipe",
+      "title": "Pelotas Teresa",
+      "page": 48
+    },
+    {
+      "type": "recipe",
+      "title": "Cocido con pelotas",
+      "page": 49
+    },
+    {
+      "type": "recipe",
+      "title": "Potaje de calabaza",
+      "page": 50
+    },
+    {
+      "type": "recipe",
+      "title": "Caldo colorado con bacalao",
+      "page": 51
+    },
+    {
+      "type": "recipe",
+      "title": "Cordero al horno",
+      "page": 52
+    },
+    {
+      "type": "recipe",
+      "title": "Migas de pan",
+      "page": 53
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz con conejo y caracoles",
+      "page": 54
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz de vigilia",
+      "page": 55
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz al horno",
+      "page": 56
+    },
+    {
+      "type": "recipe",
+      "title": "Michirones (habas hervidas)",
+      "page": 57
+    },
+    {
+      "type": "recipe",
+      "title": "Estofado de pulpo",
+      "page": 58
+    },
+    {
+      "type": "category",
+      "title": "Postres"
+    },
+    {
+      "type": "recipe",
+      "title": "Sopada",
+      "page": 59
+    },
+    {
+      "type": "recipe",
+      "title": "Plato ligero",
+      "page": 60
+    },
+    {
+      "type": "recipe",
+      "title": "Suﬂé",
+      "page": 61
+    },
+    {
+      "type": "recipe",
+      "title": "Pan de higo",
+      "page": 62
+    },
+    {
+      "type": "recipe",
+      "title": "Pastel de Teresa Zaplana",
+      "page": 63
+    },
+    {
+      "type": "recipe",
+      "title": "Tarta de galletas y chocolate",
+      "page": 64
+    },
+    {
+      "type": "group",
+      "title": "Recetas de Carmen (Juse)",
+      "page": 67
+    },
+    {
+      "type": "category",
+      "title": "Platos principales"
+    },
+    {
+      "type": "recipe",
+      "title": "Filetes de ternera en salsa",
+      "page": 68
+    },
+    {
+      "type": "recipe",
+      "title": "Cocido con pelotas",
+      "page": 69
+    },
+    {
+      "type": "group",
+      "title": "Familia Verdú (Gonzalo, Belencita y Juse)",
+      "page": 72
+    },
+    {
+      "type": "category",
+      "title": "Entrantes"
+    },
+    {
+      "type": "recipe",
+      "title": "Patatas chafadas de Juse",
+      "page": 73
+    },
+    {
+      "type": "group",
+      "title": "Más recetas",
+      "page": 76
+    },
+    {
+      "type": "category",
+      "title": "Entrantes"
+    },
+    {
+      "type": "recipe",
+      "title": "Ajoblanco con melón",
+      "page": 77
+    },
+    {
+      "type": "recipe",
+      "title": "Tomate con pimientos y bacalao de Encarna",
+      "page": 78
+    },
+    {
+      "type": "recipe",
+      "title": "Ensalada de alcachofas de Encarna",
+      "page": 79
+    },
+    {
+      "type": "category",
+      "title": "Platos principales"
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz con costra",
+      "page": 80
+    },
+    {
+      "type": "recipe",
+      "title": "Espaldilla de ternera",
+      "page": 81
+    },
+    {
+      "type": "recipe",
+      "title": "Pularda rellena",
+      "page": 82
+    },
+    {
+      "type": "category",
+      "title": "Postres"
+    },
+    {
+      "type": "recipe",
+      "title": "Bizcocho de higos",
+      "page": 83
+    },
+    {
+      "type": "recipe",
+      "title": "Tarta de queso de La Viña",
+      "page": 84
+    },
+    {
+      "type": "group",
+      "title": "Mis recetas",
+      "page": 86
+    },
+    {
+      "type": "category",
+      "title": "Entrantes"
+    },
+    {
+      "type": "recipe",
+      "title": "Pimientos asados con boquerones",
+      "page": 87
+    },
+    {
+      "type": "recipe",
+      "title": "Gazpacho verde",
+      "page": 88
+    },
+    {
+      "type": "recipe",
+      "title": "Gazpacho de cerezas",
+      "page": 88
+    },
+    {
+      "type": "recipe",
+      "title": "Gazpacho de sandía",
+      "page": 89
+    },
+    {
+      "type": "recipe",
+      "title": "Gazpacho de pepino",
+      "page": 90
+    },
+    {
+      "type": "recipe",
+      "title": "Pimientos de piquillo rellenos",
+      "page": 91
+    },
+    {
+      "type": "recipe",
+      "title": "Pan integral de espelta",
+      "page": 91
+    },
+    {
+      "type": "recipe",
+      "title": "Causa limeña",
+      "page": 92
+    },
+    {
+      "type": "recipe",
+      "title": "Crema de coliﬂor",
+      "page": 93
+    },
+    {
+      "type": "recipe",
+      "title": "Ensalada «El Mercat»",
+      "page": 94
+    },
+    {
+      "type": "recipe",
+      "title": "Ensalada de brevas",
+      "page": 94
+    },
+    {
+      "type": "recipe",
+      "title": "Pastel de boquerón",
+      "page": 95
+    },
+    {
+      "type": "recipe",
+      "title": "Coca de mollitas",
+      "page": 95
+    },
+    {
+      "type": "recipe",
+      "title": "Masa de coca de María",
+      "page": 96
+    },
+    {
+      "type": "recipe",
+      "title": "Pastel de salmón y espinacas",
+      "page": 97
+    },
+    {
+      "type": "recipe",
+      "title": "Masa de empanada de Aurora",
+      "page": 98
+    },
+    {
+      "type": "recipe",
+      "title": "Ensalada de alubias",
+      "page": 99
+    },
+    {
+      "type": "recipe",
+      "title": "Foie envuelto en cecina",
+      "page": 99
+    },
+    {
+      "type": "recipe",
+      "title": "Ceviche de langostinos",
+      "page": 100
+    },
+    {
+      "type": "recipe",
+      "title": "Chips de plátano maduro",
+      "page": 101
+    },
+    {
+      "type": "recipe",
+      "title": "Solomillos en escabeche",
+      "page": 102
+    },
+    {
+      "type": "recipe",
+      "title": "Atún en escabeche",
+      "page": 103
+    },
+    {
+      "type": "recipe",
+      "title": "Lomo de orza",
+      "page": 104
+    },
+    {
+      "type": "category",
+      "title": "Platos principales"
+    },
+    {
+      "type": "recipe",
+      "title": "Mero con alioli",
+      "page": 105
+    },
+    {
+      "type": "recipe",
+      "title": "Atún sashimi",
+      "page": 106
+    },
+    {
+      "type": "recipe",
+      "title": "Pollo de campo al horno",
+      "page": 106
+    },
+    {
+      "type": "recipe",
+      "title": "Marmitako",
+      "page": 107
+    },
+    {
+      "type": "recipe",
+      "title": "Musaka de verduras asadas",
+      "page": 108
+    },
+    {
+      "type": "recipe",
+      "title": "Musaka de carne",
+      "page": 109
+    },
+    {
+      "type": "recipe",
+      "title": "Rodaballo estofado",
+      "page": 110
+    },
+    {
+      "type": "recipe",
+      "title": "Solomillos con azúcar",
+      "page": 111
+    },
+    {
+      "type": "recipe",
+      "title": "Solomillo relleno en hojaldre",
+      "page": 112
+    },
+    {
+      "type": "recipe",
+      "title": "Solomillo con naranja y miel",
+      "page": 113
+    },
+    {
+      "type": "recipe",
+      "title": "Bacalao a la vizcaína",
+      "page": 114
+    },
+    {
+      "type": "recipe",
+      "title": "Pollo al curry",
+      "page": 115
+    },
+    {
+      "type": "recipe",
+      "title": "Manitas de cerdo",
+      "page": 116
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz con bogavante",
+      "page": 117
+    },
+    {
+      "type": "recipe",
+      "title": "Pavo de Navidad",
+      "page": 118
+    },
+    {
+      "type": "recipe",
+      "title": "Pastel de rape y merluza",
+      "page": 119
+    },
+    {
+      "type": "recipe",
+      "title": "Puntillitas con pasas",
+      "page": 120
+    },
+    {
+      "type": "recipe",
+      "title": "Migas de pan",
+      "page": 120
+    },
+    {
+      "type": "recipe",
+      "title": "Sepia con canela",
+      "page": 121
+    },
+    {
+      "type": "recipe",
+      "title": "Tocino fresco con limón",
+      "page": 122
+    },
+    {
+      "type": "category",
+      "title": "Postres"
+    },
+    {
+      "type": "recipe",
+      "title": "Bizcocho tradicional",
+      "page": 123
+    },
+    {
+      "type": "recipe",
+      "title": "Bizcocho de yogur",
+      "page": 123
+    },
+    {
+      "type": "recipe",
+      "title": "Bizcocho de zanahoria",
+      "page": 124
+    },
+    {
+      "type": "recipe",
+      "title": "Bizcocho con fresas",
+      "page": 125
+    },
+    {
+      "type": "recipe",
+      "title": "Flan de café",
+      "page": 126
+    },
+    {
+      "type": "recipe",
+      "title": "Helado de limón de Flory",
+      "page": 127
+    },
+    {
+      "type": "recipe",
+      "title": "Cordiales de Fina",
+      "page": 127
+    },
+    {
+      "type": "recipe",
+      "title": "Arroz con leche",
+      "page": 128
+    },
+    {
+      "type": "recipe",
+      "title": "Mousse de melocotón",
+      "page": 129
+    },
+    {
+      "type": "recipe",
+      "title": "Tarta de la abuela",
+      "page": 130
+    },
+    {
+      "type": "recipe",
+      "title": "Tarta cremosa de turrón",
+      "page": 130
+    },
+    {
+      "type": "recipe",
+      "title": "Helado de turrón",
+      "page": 131
+    },
+    {
+      "type": "recipe",
+      "title": "Tiramisú",
+      "page": 132
+    },
+    {
+      "type": "recipe",
+      "title": "Tiramisú de panettone",
+      "page": 133
+    },
+    {
+      "type": "recipe",
+      "title": "Monas o toñas",
+      "page": 134
+    },
+    {
+      "type": "recipe",
+      "title": "Torta de manzana",
+      "page": 135
+    },
+    {
+      "type": "group",
+      "title": "Para escribir a mano",
+      "page": 137
+    }
+  ]
+}

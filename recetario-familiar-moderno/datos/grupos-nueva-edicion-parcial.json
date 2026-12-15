@@ -78,11 +78,6 @@
         "section": "Platos principales"
       },
       {
-        "title": "Pizza de atún y queso",
-        "old": 18,
-        "section": "Platos principales"
-      },
-      {
         "title": "Potaje blanco de mamá",
         "new": "potaje_blanco_belen",
         "section": "Platos principales"
@@ -138,17 +133,12 @@
         "section": "Entrantes"
       },
       {
-        "title": "Pisto de tía Paqui",
-        "new": "pisto_tia_paqui",
-        "section": "Platos principales"
-      },
-      {
-        "title": "Flan de huevo",
+        "title": "Flan de huevo de tía Maruja",
         "old": 36,
         "section": "Postres"
       },
       {
-        "title": "Pudin de manzanas",
+        "title": "Pudin de manzanas de tía Gracia",
         "old": 38,
         "section": "Postres"
       },
@@ -163,7 +153,7 @@
         "section": "Postres"
       },
       {
-        "title": "Tortas de calabaza",
+        "title": "Tortas de calabaza de tía Gracia",
         "new": "tortas_calabaza_gracia",
         "section": "Postres"
       },
@@ -303,26 +293,6 @@
         "section": "Entrantes"
       },
       {
-        "title": "Carpaccio de tomate · Instagram",
-        "new": "carpaccio",
-        "section": "Entrantes"
-      },
-      {
-        "title": "Ensalada de Martín Berasategui",
-        "new": "ensalada_berasategui",
-        "section": "Entrantes"
-      },
-      {
-        "title": "Quiche de verduras",
-        "new": "quiche_verduras_instagram",
-        "section": "Entrantes"
-      },
-      {
-        "title": "Gazpacho de tomate y albaricoque",
-        "new": "gazpacho_albaricoque",
-        "section": "Entrantes"
-      },
-      {
         "title": "Gazpacho de sandía",
         "new": "gazpacho_sandia",
         "section": "Entrantes"
@@ -333,11 +303,6 @@
         "section": "Entrantes"
       },
       {
-        "title": "Crema fría de maíz y feta",
-        "new": "crema_maiz",
-        "section": "Entrantes"
-      },
-      {
         "title": "Arroz con costra",
         "new": "arroz_costra_rosario",
         "section": "Platos principales"
@@ -345,11 +310,6 @@
       {
         "title": "Espaldilla de ternera",
         "new": "ternera_berasategui",
-        "section": "Platos principales"
-      },
-      {
-        "title": "Arroz a banda con tropezones",
-        "new": "arroz_banda_salmorreta",
         "section": "Platos principales"
       },
       {
@@ -428,11 +388,6 @@
         "section": "Entrantes"
       },
       {
-        "title": "Almejas en salsa de pimentón",
-        "new": "almejas_pimenton",
-        "section": "Entrantes"
-      },
-      {
         "title": "Coca de mollitas",
         "new": "coca_mollitas",
         "section": "Entrantes"
@@ -440,16 +395,6 @@
       {
         "title": "Masa de coca de María",
         "new": "coca_maria",
-        "section": "Entrantes"
-      },
-      {
-        "title": "Huevos escalfados con salmón",
-        "new": "huevos_salmon",
-        "section": "Entrantes"
-      },
-      {
-        "title": "Sopa de bocata de jamón ibérico",
-        "new": "sopa_bocata_jamon",
         "section": "Entrantes"
       },
       {
@@ -465,16 +410,6 @@
       {
         "title": "Masa de empanada de Aurora",
         "new": "masa_aurora",
-        "section": "Entrantes"
-      },
-      {
-        "title": "Sardinas marinadas con hinojo",
-        "new": "sardinas_hinojo",
-        "section": "Entrantes"
-      },
-      {
-        "title": "Espinacas con feta y pasta filo",
-        "new": "espinacas_feta",
         "section": "Entrantes"
       },
       {
@@ -498,11 +433,6 @@
         "section": "Entrantes"
       },
       {
-        "title": "Ensalada con pollo",
-        "new": "ensalada_pollo",
-        "section": "Entrantes"
-      },
-      {
         "title": "Mero con alioli",
         "new": "mero",
         "section": "Platos principales"
@@ -510,11 +440,6 @@
       {
         "title": "Solomillos en escabeche",
         "new": "escabeche",
-        "section": "Platos principales"
-      },
-      {
-        "title": "Sardinas al microondas",
-        "new": "sardinas",
         "section": "Platos principales"
       },
       {
@@ -623,16 +548,6 @@
         "section": "Platos principales"
       },
       {
-        "title": "Berenjenas (título incompleto)",
-        "new": "berenjenas",
-        "section": "Platos principales"
-      },
-      {
-        "title": "Pechugas de pollo con uvas",
-        "new": "pechugas_uvas",
-        "section": "Platos principales"
-      },
-      {
         "title": "Bizcocho tradicional",
         "new": "bizcocho_trad",
         "section": "Postres"
@@ -673,23 +588,8 @@
         "section": "Postres"
       },
       {
-        "title": "Pudin de nueces o almendras",
-        "new": "pudin_nueces",
-        "section": "Postres"
-      },
-      {
         "title": "Mousse de melocotón",
         "new": "mousse_melocoton",
-        "section": "Postres"
-      },
-      {
-        "title": "Sopa de almendras",
-        "new": "sopa_almendras",
-        "section": "Postres"
-      },
-      {
-        "title": "Monas de Pascua con patata",
-        "new": "monas_patata",
         "section": "Postres"
       },
       {
@@ -710,31 +610,6 @@
       {
         "title": "Monas o toñas",
         "new": "tonas_maribel",
-        "section": "Postres"
-      },
-      {
-        "title": "Bizcocho de piña",
-        "new": "bizcocho_pina_pilar",
-        "section": "Postres"
-      },
-      {
-        "title": "Bizcocho de limón con medidas de vaso",
-        "new": "bizcocho_vaso_limon",
-        "section": "Postres"
-      },
-      {
-        "title": "Vasito tricolor",
-        "new": "vaso_tricolor_pilar",
-        "section": "Postres"
-      },
-      {
-        "title": "Tortitas de plátano",
-        "new": "tortitas_platano",
-        "section": "Postres"
-      },
-      {
-        "title": "Galletas de avena y plátano",
-        "new": "galletas_avena_platano",
         "section": "Postres"
       },
       {
