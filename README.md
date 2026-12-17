@@ -36,9 +36,13 @@ Los dibujos de la versión familiar representan platos, ingredientes y utensilio
 
 ## Recetario familiar moderno
 
-La edición de trabajo reúne las recetas por familia y dentro de cada apartado las ordena en entrantes, platos principales y postres. Incluye páginas decoradas para añadir recetas a mano y señala los datos que necesitan confirmación.
+Las dos ediciones est?n en PDF A4. Las recetas se agrupan por familia o cap?tulo y se ordenan en entrantes, platos principales y postres.
 
-- [Ver el recetario familiar actual en PDF](recetario-familiar-moderno/recetario-familiar-revision-familiar.pdf).
+- **Bel?n.** Incluye una selecci?n de seis recetas de la Vega Baja y p?ginas para completar a mano en ?Mis recetas?. [Ver PDF de Bel?n](recetario-familiar-moderno/recetario-familiar-A4-version-Belen.pdf).
+- **Maribel.** Incluye la secci?n de Teresa y el apartado ?Para escribir a mano?. [Ver PDF de Maribel](recetario-familiar-moderno/recetario-familiar-A4-version-Maribel.pdf).
+
+### Material de trabajo
+
 - [Abrir el borrador editable de textos](recetario-familiar-moderno/borrador-de-textos-editable.html) (para revisar; no regenera todav?a el PDF ilustrado).
 - [Instrucciones y limitaciones del borrador](recetario-familiar-moderno/codigo/LEEME.md).
 - [Consultar los textos de las recetas incorporadas](recetario-familiar-moderno/datos/recetas-maribel-cotejadas.json) y el [orden del libro](recetario-familiar-moderno/datos/grupos-nueva-edicion-parcial.json).
